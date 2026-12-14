@@ -228,6 +228,21 @@ body.menu-open{overflow:hidden}
 .tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:1.1em}
 .tags li{font-size:.68rem;letter-spacing:.1em;color:var(--muted);border:1px solid var(--line);padding:3px 10px;border-radius:999px;line-height:1.7}
 
+/* Projects */
+.proj{border-top:1px solid var(--line)}
+.proj li{
+  display:grid;grid-template-columns:clamp(96px,10vw,140px) minmax(0,1fr) minmax(0,1.15fr) 92px;
+  gap:clamp(12px,2.6vw,40px);align-items:baseline;
+  padding:clamp(22px,2.6vw,30px) clamp(4px,1vw,12px);border-bottom:1px solid var(--line);
+  transition:background .5s var(--ease);
+}
+.proj li:hover{background:var(--paper-2)}
+.proj .cat{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);line-height:1.9}
+.proj h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.02rem,1.6vw,1.28rem);line-height:1.5}
+.proj h3 .en{display:block;font-family:var(--sans);font-weight:300;font-size:.7rem;letter-spacing:.14em;color:var(--muted);margin-top:.5em;text-transform:uppercase}
+.proj p{font-size:.88rem;line-height:1.8}
+.proj .meta{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:right;line-height:1.9}
+
 /* Contact */
 .contact{border-top:1px solid var(--line)}
 .contact h2{font-size:clamp(1.9rem,4.6vw,3.3rem)}
@@ -280,6 +295,9 @@ body.menu-open{overflow:hidden}
   .timeline{grid-template-columns:1fr}
   .timeline li{border-right:0;border-bottom:1px solid var(--line-soft);padding:20px 0}
   .timeline li:last-child{border-bottom:0}
+  .proj li{grid-template-columns:1fr 1fr;row-gap:8px}
+  .proj p{grid-column:1 / -1}
+  .proj .meta{text-align:left}
 }
 @media (max-width:640px){
   body{font-size:15px;line-height:1.8}
@@ -308,6 +326,7 @@ body.menu-open{overflow:hidden}
   <nav class="nav" aria-label="주요 섹션">
     <a href="#about">About</a>
     <a href="#business">Business</a>
+    <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">
@@ -319,7 +338,8 @@ body.menu-open{overflow:hidden}
   <ul>
     <li><a href="#about"><span>01</span>About</a></li>
     <li><a href="#business"><span>02</span>Business</a></li>
-    <li><a href="#contact"><span>03</span>Contact</a></li>
+    <li><a href="#projects"><span>03</span>Projects</a></li>
+    <li><a href="#contact"><span>04</span>Contact</a></li>
   </ul>
   <div class="menu-foot">경남 창원시 마산합포구 동서북13길 17 &nbsp;·&nbsp; 010-6496-6084 &nbsp;·&nbsp; official@tyanc.net</div>
 </div>
@@ -505,11 +525,68 @@ body.menu-open{overflow:hidden}
     </div>
   </section>
 
+  <!-- ── Projects ──────────────────────────────────────────── -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="label">04 — Selected Projects</p>
+        <div>
+          <h2>현장에서 남긴 기록.</h2>
+          <p class="lead" style="margin-top:22px">전시 기획부터 컬렉션, 드라마 미술 협조, 건축물 미술장식품, 해외 교류까지. 티와이가 함께한 프로젝트의 일부입니다.</p>
+        </div>
+      </div>
+
+      <ol class="proj">
+        <li class="reveal">
+          <span class="cat">전시 기획</span>
+          <h3>갤러리 티와이 기획전<span class="en">Gallery Programs</span></h3>
+          <p>마산 창동 공간에서 이어온 자체 기획전과 윈도우 쇼룸 전시. 작가의 신작을 중심으로 기획·설치·리플렛 제작까지 직접 진행합니다.</p>
+          <span class="meta">연중</span>
+        </li>
+
+        <li class="reveal">
+          <span class="cat">아트 컬렉션</span>
+          <h3>기업·호텔·주거공간 컬렉션<span class="en">Collection Consulting</span></h3>
+          <p>공간의 성격과 예산에 맞춘 작품 선정과 배치, 아트 브랜딩. 작품이 공간의 인상으로 읽히도록 전체 흐름을 설계합니다.</p>
+          <span class="meta">상시</span>
+        </li>
+
+        <li class="reveal">
+          <span class="cat">미디어 협조</span>
+          <h3>KBS 드라마 &lt;현재는 아름다워&gt; · &lt;커튼콜&gt;<span class="en">Art for Broadcast</span></h3>
+          <p>드라마 세트와 장면에 필요한 미술 작품의 협조와 협찬. 화면 속 공간에 맞는 작품을 선정하고 제작 일정에 맞춰 지원했습니다.</p>
+          <span class="meta">KBS2</span>
+        </li>
+
+        <li class="reveal">
+          <span class="cat">건축물 미술장식품</span>
+          <h3>미술작품 시뮬레이션 · 심의 대응<span class="en">Public Art &amp; Installation</span></h3>
+          <p>건축물 미술작품의 작품 선정과 3D 시뮬레이션, 심의 자료 준비, 현장 설치. 건축주·설계사와 함께 실무 단위로 진행합니다.</p>
+          <span class="meta">전국</span>
+        </li>
+
+        <li class="reveal">
+          <span class="cat">해외 교류</span>
+          <h3>오사카 MOU 갤러리 교류전<span class="en">Exchange Exhibition</span></h3>
+          <p>일본 오사카의 MOU 갤러리와 교류전을 기획·진행하며, 지역 작가의 작업을 해외 관객에게 소개해 왔습니다.</p>
+          <span class="meta">Osaka</span>
+        </li>
+
+        <li class="reveal">
+          <span class="cat">예술 교육</span>
+          <h3>지역 학교·기관 문화예술 교육<span class="en">Art Education</span></h3>
+          <p>청소년 진로체험과 기관 대상 강연·워크숍을 기획·출강합니다. 배우는 일이 진로와 지역의 문화로 이어지도록 돕습니다.</p>
+          <span class="meta">경남</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <!-- ── Contact ────────────────────────────────────────────── -->
   <section class="section contact" id="contact">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="label">04 — Contact</p>
+        <p class="label">05 — Contact</p>
         <div>
           <h2>전시, 작가, 프로젝트 —<br>무엇이든 이야기해 주세요.</h2>
           <p style="margin-top:26px"><a class="mail-link" href="mailto:official@tyanc.net">official@tyanc.net</a></p>
