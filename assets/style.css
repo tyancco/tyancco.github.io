@@ -137,7 +137,7 @@ body.menu-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){.scroll-cue i::after{animation:none;transform:none}}
 
 /* ── Interior page head ───────────────────────────────────────── */
-.page-head{padding-top:clamp(124px,17vh,184px);padding-bottom:clamp(40px,6vw,72px)}
+.page-head{padding-top:clamp(124px,17vh,184px);padding-bottom:clamp(28px,4vw,56px)}
 .page-head h1{font-size:clamp(2rem,4.7vw,3.55rem);line-height:1.26;letter-spacing:-.022em;margin-top:clamp(16px,2.4vw,26px)}
 .page-head .lead{max-width:48ch;margin-top:clamp(20px,3vw,32px)}
 .page-head .head-meta{
@@ -145,11 +145,11 @@ body.menu-open{overflow:hidden}
   border-top:1px solid var(--line);margin-top:clamp(30px,5vw,56px);padding-top:16px;
   font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
 }
-.page-head .head-meta a{border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .35s var(--ease)}
+.page-head .head-meta a{border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .35s var(--ease);text-transform:none;letter-spacing:.06em}
 .page-head .head-meta a:hover{border-color:var(--ink);color:var(--ink)}
 
 /* ── Sections ─────────────────────────────────────────────────── */
-.section{padding:clamp(72px,10vw,132px) 0;border-top:1px solid var(--line-soft)}
+.section{padding:clamp(64px,8.4vw,112px) 0;border-top:1px solid var(--line-soft)}
 .section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(18px,5vw,80px);align-items:start;margin-bottom:clamp(40px,6vw,78px)}
 .section-head .label{padding-top:.6em}
 .section-head h2{margin-top:-.08em}
@@ -157,7 +157,7 @@ body.menu-open{overflow:hidden}
 .section-note{margin-top:clamp(30px,4vw,48px);font-size:.8rem;color:var(--muted);line-height:1.9;letter-spacing:.02em}
 
 /* ── Home: selected projects ──────────────────────────────────── */
-.home-sec{padding:clamp(70px,9vw,120px) 0;border-top:1px solid var(--line-soft)}
+.home-sec{padding:clamp(64px,8.4vw,112px) 0;border-top:1px solid var(--line-soft)}
 .home-sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px 32px;margin-bottom:clamp(30px,4.4vw,54px)}
 .home-sec-head h2{font-size:clamp(1.55rem,3vw,2.4rem)}
 .all-link{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--line);padding-bottom:3px;transition:border-color .35s var(--ease),color .35s var(--ease)}
@@ -272,7 +272,10 @@ body.menu-open{overflow:hidden}
 
 /* ── Exhibition ───────────────────────────────────────────────── */
 .exh{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);border-top:1px solid var(--line);padding-top:clamp(26px,3.4vw,38px)}
-.exh-title{font-family:var(--serif);font-weight:300;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--ink);line-height:1.5;margin-bottom:.75em}
+/* 전시 페이지: 섹션 상단 괘선과 겹치지 않게 */
+.exh-section{padding-top:clamp(36px,4.6vw,64px)}
+.exh-section .exh{border-top:0;padding-top:0}
+.exh-title{font-family:var(--serif);font-weight:300;font-size:clamp(1.35rem,2.6vw,2.05rem);color:var(--ink);line-height:1.45;letter-spacing:-.015em;margin-bottom:.7em}
 .exh p{font-size:.92rem;line-height:1.85}
 .exh-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-left:1px solid var(--line);padding-left:clamp(18px,2.6vw,34px);margin:0}
 .exh-meta dt{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.5em}

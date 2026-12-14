@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA — mobile preview</title>
+<style>
+  body{margin:0;background:#ddd;font-family:system-ui,sans-serif}
+  .grid{display:grid;grid-template-columns:repeat(3,390px);gap:20px;padding:20px;justify-content:center}
+  .cell{background:#fff}
+  .cap{font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:8px 4px;color:#333}
+  iframe{width:390px;height:2300px;border:1px solid #bbb;display:block}
+</style>
+</head>
+<body>
+<div class="grid">
+  <div class="cell"><div class="cap">Home</div><iframe src="/?qa=1" title="home"></iframe></div>
+  <div class="cell"><div class="cap">About</div><iframe src="/about/?qa=1" title="about"></iframe></div>
+  <div class="cell"><div class="cap">Business</div><iframe src="/business/?qa=1" title="business"></iframe></div>
+  <div class="cell"><div class="cap">Projects</div><iframe src="/projects/?qa=1" title="projects"></iframe></div>
+  <div class="cell"><div class="cap">Art Exhibition</div><iframe src="/exhibition/?qa=1" title="exhibition"></iframe></div>
+  <div class="cell"><div class="cap">Contact</div><iframe src="/contact/?qa=1" title="contact"></iframe></div>
+</div>
+</body>
+</html>
