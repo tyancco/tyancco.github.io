@@ -3,23 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<title>QA</title>
+<title>QA2</title>
 <style>
-  body{margin:0;background:#ddd;font:12px/1.4 sans-serif;display:flex;gap:12px;padding:12px;align-items:flex-start}
+  body{margin:0;background:#ddd;font:12px/1.4 sans-serif;display:flex;gap:10px;padding:10px;align-items:flex-start}
   figure{margin:0}
   figcaption{padding:4px 0;color:#333}
   iframe{width:390px;height:844px;border:0;background:#fff;display:block}
 </style>
 </head>
 <body>
-  <figure><figcaption>390 · hero</figcaption><iframe data-hash="top" title="mobile hero"></iframe></figure>
-  <figure><figcaption>390 · about</figcaption><iframe data-hash="about" title="mobile about"></iframe></figure>
-  <figure><figcaption>390 · vision</figcaption><iframe data-hash="vision" title="mobile vision"></iframe></figure>
-  <figure><figcaption>390 · business</figcaption><iframe data-hash="business" title="mobile business"></iframe></figure>
-  <figure><figcaption>390 · contact</figcaption><iframe data-hash="contact" title="mobile contact"></iframe></figure>
+  <figure><figcaption>business · areas 03–05</figcaption><iframe data-hash="business" data-scroll="900" title="b1"></iframe></figure>
+  <figure><figcaption>business · areas 06–08</figcaption><iframe data-hash="business" data-scroll="2300" title="b2"></iframe></figure>
+  <figure><figcaption>business · area 08 end</figcaption><iframe data-hash="business" data-scroll="3600" title="b3"></iframe></figure>
+  <figure><figcaption>contact · blocks + footer</figcaption><iframe data-hash="contact" data-scroll="500" title="c1"></iframe></figure>
   <script>
     var t = Date.now();
     Array.prototype.forEach.call(document.querySelectorAll('iframe[data-hash]'), function (f, i) {
+      var y = parseInt(f.getAttribute('data-scroll'), 10) || 0;
+      f.addEventListener('load', function () {
+        try {
+          f.contentWindow.scrollTo({ top: y, left: 0, behavior: 'instant' });
+        } catch (e) {}
+      });
       f.src = 'https://tyanc.net/?q=' + t + '-' + i + '#' + f.getAttribute('data-hash');
     });
   </script>
