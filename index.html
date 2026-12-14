@@ -21,18 +21,20 @@
 <meta name="twitter:title" content="갤러리 티와이 · 티와이에이앤씨 (TY A&amp;C)">
 <meta name="twitter:description" content="예술과 비즈니스, 현장을 잇는 아트 파트너. 전시 · 작가 · 건축물 미술장식품 · 컨설팅 · 교육.">
 <meta name="twitter:image" content="https://tyanc.net/assets/og-image.jpg">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@200;300;400&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ArtGallery",
-  "name": "갤러리 티와이 (Gallery TY)",
-  "alternateName": "티와이에이앤씨 (TY A&C)",
+  "@type": "Organization",
+  "name": "티와이에이앤씨 (TY A&C)",
+  "alternateName": "갤러리 티와이 (Gallery TY)",
   "url": "https://tyanc.net/",
+  "logo": "https://tyanc.net/favicon.svg",
   "image": "https://tyanc.net/assets/og-image.jpg",
   "email": "official@tyanc.net",
   "telephone": "+82-10-6496-6084",
@@ -46,304 +48,20 @@
   }
 }
 </script>
-<style>
-/* ── Reset & tokens ───────────────────────────────────────────── */
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-:root{
-  --paper:#FAFAF8;
-  --paper-2:#F3F1EA;
-  --ink:#141414;
-  --ink-soft:#3B3833;
-  --muted:#6E695F;
-  --line:rgba(20,20,20,.13);
-  --line-soft:rgba(20,20,20,.07);
-  --dark:#121110;
-  --cream:#F2EEE7;
-  --cream-muted:rgba(242,238,231,.62);
-  --serif:"Noto Serif KR","Nanum Myeongjo","Iowan Old Style",Georgia,"Times New Roman",serif;
-  --sans:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Helvetica Neue",Arial,sans-serif;
-  --max:1280px;
-  --pad:clamp(20px,5vw,48px);
-  --ease:cubic-bezier(.22,.61,.36,1);
-}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{
-  margin:0;background:var(--paper);color:var(--ink);
-  font-family:var(--sans);font-weight:300;font-size:clamp(15px,1.02vw,16.5px);
-  line-height:1.85;letter-spacing:.005em;
-  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
-  text-rendering:optimizeLegibility;
-  word-break:keep-all;overflow-wrap:break-word;
-}
-h1,h2,h3,p,li,dt,dd,address{word-break:keep-all}
-h1,h2{text-wrap:balance}
-img{display:block;max-width:100%;height:auto}
-a{color:inherit;text-decoration:none}
-h1,h2,h3,h4,p,ul,ol,figure{margin:0}
-ul,ol{padding:0;list-style:none}
-::selection{background:#141414;color:#FAFAF8}
-:focus-visible{outline:1.5px solid var(--ink);outline-offset:4px}
-.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 20px;z-index:200}
-.skip:focus{left:12px;top:12px}
-
-/* ── Type helpers ─────────────────────────────────────────────── */
-.label{
-  font-family:var(--sans);font-size:.68rem;font-weight:400;letter-spacing:.26em;
-  text-transform:uppercase;color:var(--muted);
-}
-.label .dot{display:inline-block;margin:0 .55em;opacity:.6}
-.serif{font-family:var(--serif);font-weight:300}
-h1,h2{font-family:var(--serif);font-weight:300;letter-spacing:-.015em;line-height:1.3}
-h2{font-size:clamp(1.72rem,3.5vw,2.85rem)}
-h3{font-family:var(--sans);font-weight:400;font-size:clamp(1.02rem,1.45vw,1.22rem);letter-spacing:0;line-height:1.6}
-p{color:var(--ink-soft)}
-.lead{font-size:clamp(1rem,1.22vw,1.14rem);color:var(--ink-soft)}
-
-/* ── Header ───────────────────────────────────────────────────── */
-.site-header{
-  position:fixed;inset:0 0 auto 0;z-index:100;
-  display:flex;align-items:center;justify-content:space-between;gap:24px;
-  height:74px;padding:0 var(--pad);
-  background:rgba(250,250,248,0);border-bottom:1px solid transparent;
-  transition:background .45s var(--ease),border-color .45s var(--ease),height .35s var(--ease);
-  mix-blend-mode:normal;
-}
-.site-header.is-scrolled{background:rgba(250,250,248,.92);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line-soft);height:64px}
-.brand{display:flex;align-items:baseline;gap:.7em;font-size:.74rem;letter-spacing:.28em;text-transform:uppercase;font-weight:400}
-.brand .sep{color:var(--muted);font-weight:300}
-.brand .sub{color:var(--muted)}
-.nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,34px)}
-.nav a{
-  font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);
-  padding:6px 0;position:relative;transition:color .3s var(--ease);
-}
-.nav a::after{
-  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--ink);
-  transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease);
-}
-.nav a:hover,.nav a[aria-current="true"]{color:var(--ink)}
-.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1);transform-origin:left}
-.nav-toggle{
-  display:none;align-items:center;gap:10px;background:none;border:0;padding:8px 0;cursor:pointer;
-  font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);
-}
-.nav-toggle .bars{display:block;width:26px;height:9px;position:relative}
-.nav-toggle .bars::before,.nav-toggle .bars::after{content:"";position:absolute;left:0;width:26px;height:1px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
-.nav-toggle .bars::before{top:0}
-.nav-toggle .bars::after{bottom:0}
-body.menu-open .nav-toggle .bars::before{transform:translateY(4px) rotate(45deg)}
-body.menu-open .nav-toggle .bars::after{transform:translateY(-4px) rotate(-45deg)}
-
-.menu{
-  position:fixed;inset:0;z-index:95;background:var(--paper);
-  display:flex;flex-direction:column;justify-content:center;
-  padding:96px var(--pad) 48px;
-  opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s;
-}
-body.menu-open .menu{opacity:1;visibility:visible}
-body.menu-open{overflow:hidden}
-.menu ul{display:flex;flex-direction:column;gap:clamp(6px,1.6vh,18px)}
-.menu a{font-family:var(--serif);font-weight:300;font-size:clamp(1.7rem,7vw,2.6rem);letter-spacing:-.01em;display:flex;align-items:baseline;gap:.7em}
-.menu a span{font-family:var(--sans);font-size:.62rem;letter-spacing:.2em;color:var(--muted);transform:translateY(-.5em)}
-.menu .menu-foot{margin-top:auto;padding-top:40px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted);letter-spacing:.04em}
-
-/* ── Hero ─────────────────────────────────────────────────────── */
-.hero{
-  min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
-  padding-top:clamp(120px,18vh,190px);padding-bottom:clamp(28px,4vh,44px);
-}
-.hero .wrap{width:100%}
-.hero-top{margin-bottom:clamp(40px,7vh,86px)}
-.hero h1{
-  font-size:clamp(2.15rem,5.9vw,4.6rem);line-height:1.26;letter-spacing:-.025em;
-  margin:clamp(18px,3vh,30px) 0 0;
-}
-.hero h1 em{font-style:normal;position:relative;white-space:nowrap}
-.hero h1 em::after{
-  content:"";position:absolute;left:0;right:0;bottom:.06em;height:1px;background:var(--line);
-}
-.hero-bottom{
-  display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);
-  align-items:end;border-top:1px solid var(--line);padding-top:clamp(22px,3vh,34px);
-}
-.hero-lead{max-width:44ch;font-size:clamp(.96rem,1.1vw,1.05rem);color:var(--ink-soft)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:flex-end}
-.hero-meta div{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.9}
-.hero-meta div b{display:block;font-weight:400;color:var(--ink);letter-spacing:.1em}
-.scroll-cue{margin-top:clamp(28px,5vh,54px);display:flex;align-items:center;gap:14px;font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
-.scroll-cue i{display:block;width:52px;height:1px;background:var(--line);position:relative;overflow:hidden}
-.scroll-cue i::after{content:"";position:absolute;inset:0;background:var(--ink);transform:translateX(-100%);animation:cue 3.4s var(--ease) infinite}
-@keyframes cue{0%{transform:translateX(-100%)}55%{transform:translateX(0)}100%{transform:translateX(100%)}}
-@media (prefers-reduced-motion:reduce){.scroll-cue i::after{animation:none;transform:none}}
-
-/* ── Sections ─────────────────────────────────────────────────── */
-.section{padding:clamp(76px,11vw,148px) 0;border-top:1px solid var(--line-soft)}
-.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(18px,5vw,80px);align-items:start;margin-bottom:clamp(40px,6vw,78px)}
-.section-head .label{padding-top:.6em}
-.section-head h2{margin-top:-.08em}
-.section-head p{max-width:52ch}
-
-/* About */
-.about-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,6vw,90px)}
-.about-body p+p{margin-top:1.2em}
-.pull{
-  font-family:var(--serif);font-weight:300;font-size:clamp(1.12rem,1.75vw,1.42rem);line-height:1.8;
-  color:var(--ink);border-left:1px solid var(--line);padding-left:clamp(18px,2.4vw,30px);
-}
-.timeline{margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr)}
-.timeline li{padding:26px 24px 4px 0;border-right:1px solid var(--line-soft)}
-.timeline li:last-child{border-right:0;padding-right:0}
-.timeline .yr{font-family:var(--serif);font-size:clamp(1.35rem,2.2vw,1.75rem);letter-spacing:.01em;display:block;margin-bottom:.35em}
-.timeline .tx{font-size:.86rem;color:var(--muted);line-height:1.75;display:block;max-width:30ch}
-
-/* Vision */
-.vision{background:var(--paper-2)}
-.vision .statement{
-  font-family:var(--serif);font-weight:200;font-size:clamp(1.6rem,4.2vw,3.1rem);
-  line-height:1.45;letter-spacing:-.02em;max-width:24ch;
-}
-.vision .mission{margin-top:clamp(26px,4vw,44px);max-width:60ch}
-.vision .mission .label{display:block;margin-bottom:.8em}
-.c-list{margin-top:clamp(44px,6vw,76px);display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
-.c-list li{padding:26px 22px 0 0;border-right:1px solid var(--line-soft)}
-.c-list li:last-child{border-right:0}
-.c-list b{display:block;font-family:var(--serif);font-weight:400;font-size:1.05rem;letter-spacing:.02em;margin-bottom:.7em}
-.c-list span{font-size:.83rem;color:var(--muted);line-height:1.75;display:block}
-
-/* Business areas */
-.areas{border-top:1px solid var(--line)}
-.area{
-  display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,1.25fr);gap:clamp(14px,3vw,44px);
-  padding:clamp(26px,3.4vw,40px) clamp(8px,1.4vw,20px);border-bottom:1px solid var(--line);
-  transition:background .5s var(--ease);
-}
-.area:hover{background:var(--paper-2)}
-.area-num{font-family:var(--serif);font-size:.95rem;color:var(--muted);letter-spacing:.08em;padding-top:.35em}
-.area-title h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.12rem,1.9vw,1.5rem);line-height:1.45}
-.area-title .kr{display:block;font-family:var(--sans);font-weight:300;font-size:.8rem;letter-spacing:.13em;color:var(--muted);margin-top:.55em;text-transform:uppercase}
-.area-desc p{font-size:.92rem;line-height:1.85}
-.tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:1.1em}
-.tags li{font-size:.68rem;letter-spacing:.1em;color:var(--muted);border:1px solid var(--line);padding:3px 10px;border-radius:999px;line-height:1.7}
-
-/* Projects */
-.proj{border-top:1px solid var(--line)}
-.proj li{
-  display:grid;grid-template-columns:clamp(96px,10vw,140px) minmax(0,1fr) minmax(0,1.15fr) 92px;
-  gap:clamp(12px,2.6vw,40px);align-items:baseline;
-  padding:clamp(22px,2.6vw,30px) clamp(4px,1vw,12px);border-bottom:1px solid var(--line);
-  transition:background .5s var(--ease);
-}
-.proj li:hover{background:var(--paper-2)}
-.proj .cat{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);line-height:1.9}
-.proj h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.02rem,1.6vw,1.28rem);line-height:1.5}
-.proj h3 .en{display:block;font-family:var(--sans);font-weight:300;font-size:.7rem;letter-spacing:.14em;color:var(--muted);margin-top:.5em;text-transform:uppercase}
-.proj p{font-size:.88rem;line-height:1.8}
-.proj .meta{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:right;line-height:1.9}
-
-/* Exhibition archive */
-.exh{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);border-top:1px solid var(--line);padding-top:clamp(26px,3.4vw,38px)}
-.exh-title{font-family:var(--serif);font-weight:300;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--ink);line-height:1.5;margin-bottom:.75em}
-.exh p{font-size:.92rem;line-height:1.85}
-.exh-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-left:1px solid var(--line);padding-left:clamp(18px,2.6vw,34px);margin:0}
-.exh-meta dt{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.5em}
-.exh-meta dd{margin:0;font-size:.86rem;color:var(--ink);line-height:1.7}
-
-/* Contact */
-.contact{border-top:1px solid var(--line)}
-.contact h2{font-size:clamp(1.9rem,4.6vw,3.3rem)}
-.mail-link{
-  display:inline-block;font-family:var(--serif);font-weight:300;
-  font-size:clamp(1.3rem,3.4vw,2.5rem);letter-spacing:-.01em;
-  border-bottom:1px solid var(--line);padding-bottom:.1em;transition:border-color .4s var(--ease)
-}
-.mail-link:hover{border-color:var(--ink)}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--line);padding-top:clamp(26px,3.4vw,38px)}
-.contact-block h4{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-bottom:1.1em}
-.contact-block p,.contact-block address{font-style:normal;font-size:.9rem;line-height:1.85;color:var(--ink-soft)}
-.contact-block a{border-bottom:1px solid var(--line-soft)}
-.contact-block a:hover{border-color:var(--ink)}
-.contact-block .kv{display:flex;gap:10px;font-size:.86rem;margin-top:.5em}
-.contact-block .kv span{color:var(--muted);min-width:3.4em;font-size:.76rem;letter-spacing:.06em;padding-top:.15em}
-.map-link{display:inline-flex;align-items:center;gap:8px;margin-top:1.1em;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:3px}
-.map-link:hover{border-color:var(--ink)}
-
-/* Footer */
-.site-footer{border-top:1px solid var(--line);padding:clamp(34px,4.6vw,54px) 0 clamp(30px,4vw,44px);background:var(--paper)}
-.footer-in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:baseline;justify-content:space-between;font-size:.72rem;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
-.footer-in a{text-transform:none;letter-spacing:.06em}
-.footer-in .fb{color:var(--ink);letter-spacing:.24em}
-.footer-note{margin-top:18px;font-size:.7rem;color:var(--muted);letter-spacing:.04em;text-transform:none;line-height:1.9}
-.to-top{border-bottom:1px solid var(--line);padding-bottom:2px}
-.to-top:hover{color:var(--ink);border-color:var(--ink)}
-
-/* ── Reveal ───────────────────────────────────────────────────── */
-.reveal{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.reveal.is-in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
-/* ── Responsive ───────────────────────────────────────────────── */
-@media (max-width:1080px){
-  .hero{min-height:auto;padding-top:clamp(120px,16vh,160px);padding-bottom:clamp(40px,6vh,60px)}
-  .c-list{grid-template-columns:repeat(3,1fr);row-gap:26px}
-  .c-list li:nth-child(3){border-right:0}
-  .contact-grid{grid-template-columns:repeat(2,1fr)}
-  .proj li{grid-template-columns:clamp(88px,12vw,120px) minmax(0,1fr) 76px;row-gap:6px}
-  .proj .cat{grid-column:1;grid-row:1}
-  .proj h3{grid-column:2;grid-row:1}
-  .proj p{grid-column:2;grid-row:2}
-  .proj .meta{grid-column:3;grid-row:1}
-}
-@media (max-width:880px){
-  .nav{display:none}
-  .nav-toggle{display:inline-flex}
-  .hero-bottom{grid-template-columns:1fr;gap:24px}
-  .hero-meta{justify-content:flex-start}
-  .section-head{grid-template-columns:1fr;gap:20px}
-  .about-grid{grid-template-columns:1fr}
-  .area{grid-template-columns:44px minmax(0,1fr);row-gap:12px}
-  .area-desc{grid-column:2}
-  .timeline{grid-template-columns:1fr}
-  .timeline li{border-right:0;border-bottom:1px solid var(--line-soft);padding:20px 0}
-  .timeline li:last-child{border-bottom:0}
-  .proj li{grid-template-columns:1fr;row-gap:8px}
-  .proj .cat,.proj h3,.proj p,.proj .meta{grid-column:auto;grid-row:auto}
-  .proj .meta{text-align:left}
-  .exh{grid-template-columns:1fr;gap:22px}
-  .exh-meta{border-left:0;padding-left:0;border-top:1px solid var(--line-soft);padding-top:20px}
-}
-@media (max-width:640px){
-  body{font-size:15px;line-height:1.8}
-  .hero{min-height:auto;padding-top:104px;padding-bottom:32px}
-  .hero h1{font-size:clamp(1.68rem,7.5vw,2.1rem);line-height:1.34}
-  .hero h1 em{white-space:normal}
-  .hero-lead{max-width:none}
-  .hero-meta{gap:6px 22px}
-  .c-list{grid-template-columns:1fr;border-top:0}
-  .c-list li{border-right:0;border-top:1px solid var(--line-soft);padding:18px 0}
-  .contact-grid{grid-template-columns:1fr}
-  .menu a{font-size:1.55rem}
-  .section{padding:64px 0}
-  .area{padding:24px 4px}
-}
-@media print{.site-header,.menu,.scroll-cue{display:none}.reveal{opacity:1;transform:none}}
-</style>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
 <header class="site-header" id="siteHeader">
-  <a class="brand" href="#top" aria-label="갤러리 티와이 티와이에이앤씨, 맨 위로">
+  <a class="brand" href="/" aria-label="갤러리 티와이 · 티와이에이앤씨, 홈으로">
     <span>Gallery TY</span><span class="sep">|</span><span class="sub">TY A&amp;C</span>
   </a>
-  <nav class="nav" aria-label="주요 섹션">
-    <a href="#about">About</a>
-    <a href="#business">Business</a>
-    <a href="#projects">Projects</a>
-    <a href="#exhibition">Art Exhibition</a>
-    <a href="#contact">Contact</a>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a href="/about/">About</a>
+    <a href="/business/">Business</a>
+    <a href="/projects/">Projects</a>
+    <a href="/exhibition/">Art Exhibition</a>
+    <a href="/contact/">Contact</a>
   </nav>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">
     <span class="bars" aria-hidden="true"></span><span>Menu</span>
@@ -352,18 +70,18 @@ body.menu-open{overflow:hidden}
 
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="메뉴">
   <ul>
-    <li><a href="#about"><span>01</span>About</a></li>
-    <li><a href="#business"><span>02</span>Business</a></li>
-    <li><a href="#projects"><span>03</span>Projects</a></li>
-    <li><a href="#exhibition"><span>04</span>Art Exhibition</a></li>
-    <li><a href="#contact"><span>05</span>Contact</a></li>
+    <li><a href="/about/"><span>01</span>About</a></li>
+    <li><a href="/business/"><span>02</span>Business</a></li>
+    <li><a href="/projects/"><span>03</span>Projects</a></li>
+    <li><a href="/exhibition/"><span>04</span>Art Exhibition</a></li>
+    <li><a href="/contact/"><span>05</span>Contact</a></li>
   </ul>
-  <div class="menu-foot">경남 창원시 마산합포구 동서북13길 17 &nbsp;·&nbsp; 010-6496-6084 &nbsp;·&nbsp; official@tyanc.net</div>
+  <div class="menu-foot">경남 창원시 마산합포구 동서북13길 17 &nbsp;·&nbsp; 010-6496-6084<br>official@tyanc.net</div>
 </div>
 
 <main id="main">
   <!-- ── Hero ───────────────────────────────────────────────── -->
-  <section class="hero" id="top">
+  <section class="hero">
     <div class="wrap">
       <div class="hero-top">
         <p class="label">Gallery TY<span class="dot">·</span>TY A&amp;C<span class="dot">·</span>Since 2014</p>
@@ -381,286 +99,85 @@ body.menu-open{overflow:hidden}
     </div>
   </section>
 
-  <!-- ── About ──────────────────────────────────────────────── -->
-  <section class="section" id="about">
+  <!-- ── Selected Projects ───────────────────────────────────── -->
+  <section class="home-sec" aria-labelledby="hp-title">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label">01 — About Us</p>
+      <div class="home-sec-head reveal">
         <div>
-          <h2>전시 공간에서 시작해,<br>예술의 현장을 넓혀온 회사.</h2>
+          <p class="label">Selected Projects</p>
+          <h2 id="hp-title" style="margin-top:.45em">현장에서 남긴 기록.</h2>
         </div>
+        <a class="all-link" href="/projects/">All projects →</a>
       </div>
 
-      <div class="about-grid reveal">
-        <div class="about-body">
-          <p>티와이(Gallery TY)는 2014년 통영에서 시작해 일상 속에서 예술을 가까이 만날 수 있도록 하는 갤러리로 출발했습니다. 2020년 마산 창동으로 이전하며 티와이에이앤씨(TY A&amp;C)를 설립했고, 작가 매니지먼트와 협업 프로젝트를 통해 예술가와 함께 장기적인 커리어 시스템을 구축해 왔습니다.</p>
-          <p>현재는 전시 공간을 넘어 작가 매니지먼트, 건축물 미술장식품, 아트 컨설팅, 예술 교육까지 사업 영역을 넓히고 있습니다. 갤러리와 전시에서 쌓아온 감각을 바탕으로, 건축물 미술작품의 기획·제작·심의·설치처럼 현장에서 결과물로 남는 일을 실무 단위로 함께합니다.</p>
-        </div>
-        <div>
-          <p class="pull">예술은 보여지는 것에서 끝나지 않습니다. 사람의 일상과 관계를 맺고, 장소의 인상을 완성합니다. 우리는 예술의 감수성과 현장의 실무를 함께 다루며, 예술이 오래 작동하는 구조를 만들어 갑니다.</p>
-        </div>
-      </div>
-
-      <ol class="timeline reveal">
+      <ol class="feed reveal">
         <li>
-          <span class="yr">2014</span>
-          <span class="tx">경남 통영에서 갤러리 티와이 창업. 일상 속의 예술을 향한 첫 자리.</span>
+          <a href="/projects/#gallery-programs">
+            <span class="cat">전시 기획</span>
+            <h3>갤러리 티와이 기획전<span class="en">Gallery Programs</span></h3>
+            <p>마산 창동 공간에서 이어온 자체 기획전과 윈도우 쇼룸 전시. 작가의 신작을 중심으로 기획·설치·리플렛 제작까지 직접 진행합니다.</p>
+            <span class="arw" aria-hidden="true">→</span>
+          </a>
         </li>
         <li>
-          <span class="yr">2020</span>
-          <span class="tx">마산 창동으로 이전, 티와이에이앤씨(TY A&amp;C) 법인 설립과 스튜디오 운영.</span>
+          <a href="/projects/#collection">
+            <span class="cat">아트 컬렉션</span>
+            <h3>기업·호텔·주거공간 컬렉션<span class="en">Collection Consulting</span></h3>
+            <p>공간의 성격과 예산에 맞춘 작품 선정과 배치, 아트 브랜딩. 작품이 공간의 인상으로 읽히도록 전체 흐름을 설계합니다.</p>
+            <span class="arw" aria-hidden="true">→</span>
+          </a>
         </li>
         <li>
-          <span class="yr">2025 –</span>
-          <span class="tx">전시·작가·건축물 미술장식품·교육을 잇는 복합문화 비즈니스로 확장.</span>
+          <a href="/projects/#drama">
+            <span class="cat">미디어 협조</span>
+            <h3>KBS 드라마 미술 협조<span class="en">현재는 아름다워 · 커튼콜</span></h3>
+            <p>드라마 세트와 장면에 필요한 미술 작품의 협조와 협찬. 화면 속 공간에 맞는 작품을 골라 제작 일정에 맞춰 지원했습니다.</p>
+            <span class="arw" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="/projects/#public-art">
+            <span class="cat">건축물 미술장식품</span>
+            <h3>미술작품 시뮬레이션 · 심의 대응<span class="en">Public Art &amp; Installation</span></h3>
+            <p>작품 선정과 3D 시뮬레이션, 심의 자료 준비, 현장 설치. 건축주·설계사와 함께 실무 단위로 진행합니다.</p>
+            <span class="arw" aria-hidden="true">→</span>
+          </a>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- ── Vision ─────────────────────────────────────────────── -->
-  <section class="section vision" id="vision">
+  <!-- ── Business overview ───────────────────────────────────── -->
+  <section class="home-sec" aria-labelledby="hb-title">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label">02 — Vision &amp; Mission</p>
-        <p class="statement">예술과 사람,<br>그리고 산업의 현장을 잇다.</p>
-      </div>
-      <div class="mission reveal">
-        <span class="label">Mission</span>
-        <p class="lead">예술의 가치를 현실의 시스템 안으로 확장합니다. 티와이에이앤씨는 전시와 작가 매니지먼트, 건축물 미술장식품, 아트 컨설팅, 예술 교육을 하나의 사업 구조 안에서 운영하며, 예술이 실제로 쓰이고 오래 남는 자리를 만들어 갑니다.</p>
-      </div>
-      <ul class="c-list reveal">
-        <li><b>Connect</b><span>예술가, 기관, 기업, 지역이 협력하는 생태계를 설계한다.</span></li>
-        <li><b>Curate</b><span>감각적 기획으로 예술의 사회적·경제적 가치를 재구성한다.</span></li>
-        <li><b>Create</b><span>예술적 감수성과 실무적 전문성을 융합한 새로운 문화 솔루션을 제안한다.</span></li>
-        <li><b>Continue</b><span>지역의 예술이 지속 가능한 문화산업으로 성장하도록 돕는다.</span></li>
-        <li><b>Communicate</b><span>예술을 언어로 삼아 사람과 기관, 사회를 연결한다.</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ── Business Areas ─────────────────────────────────────── -->
-  <section class="section" id="business">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label">03 — Business Areas</p>
+      <div class="home-sec-head reveal">
         <div>
-          <h2>여덟 개의 영역,<br>하나의 예술 생태계.</h2>
-          <p class="lead" style="margin-top:22px">전시에서 미술장식품·아트상품까지, 기획에서 홍보·유통·교육까지. 티와이는 예술을 중심으로 한 사업 구조를 한자리에서 운영합니다.</p>
+          <p class="label">Business Areas</p>
+          <h2 id="hb-title" style="margin-top:.45em">여덟 개의 영역, 하나의 예술 생태계.</h2>
         </div>
+        <a class="all-link" href="/business/">View all →</a>
       </div>
 
-      <ol class="areas">
-        <li class="area reveal">
-          <span class="area-num">01</span>
-          <div class="area-title">
-            <h3>Gallery &amp; Exhibition<span class="kr">갤러리 · 전시</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>갤러리 티와이의 기획전과 윈도우 쇼룸을 운영합니다. 리플렛과 시트지 제작까지 직접 지원하여, 기획부터 설치·철수까지 한 흐름에서 마무리합니다.</p>
-            <ul class="tags"><li>기획전</li><li>윈도우 쇼룸</li><li>설치·철수</li><li>인쇄 지원</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">02</span>
-          <div class="area-title">
-            <h3>Artist Office &amp; Management<span class="kr">작가 오피스 · 매니지먼트</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>전속 및 파트너 작가의 브랜딩과 행정·커리어 관리를 맡습니다. 공모·지원사업 기획서 작성, 포트폴리오 정리, 국내외 아트페어 참가 지원까지 작가의 활동 주기를 함께 설계합니다.</p>
-            <ul class="tags"><li>작가 브랜딩</li><li>공모·지원사업</li><li>포트폴리오</li><li>아트페어</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">03</span>
-          <div class="area-title">
-            <h3>건축물 미술장식품<span class="kr">Public Art &amp; Installation</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>건축물 미술작품(미술장식품)의 기획·제작·심의 대응·설치까지 실무 전 과정을 맡습니다. 작품 선정과 3D 시뮬레이션, 심의 자료 준비, 현장 설치와 사후 관리까지 건축주·설계사와 함께 진행하며, 미술대학 출신 작가와 해외 석·박사, 현직 교수로 구성된 작가 네트워크에서 프로젝트에 맞는 작가를 제안합니다.</p>
-            <ul class="tags"><li>미술장식품</li><li>심의 대응</li><li>3D 시뮬레이션</li><li>설치 실무</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">04</span>
-          <div class="area-title">
-            <h3>Art Consulting &amp; Project<span class="kr">아트 컨설팅 · 프로젝트</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>기업·호텔·주거공간의 컬렉션을 컨설팅하고 공간의 예술 브랜딩을 설계합니다. KBS 드라마 &lt;커튼콜&gt; 등 미디어·드라마 미술 협조, 일본 오사카 MOU 갤러리와의 해외 교류전까지 프로젝트의 범위를 넓혀 왔습니다.</p>
-            <ul class="tags"><li>컬렉션 컨설팅</li><li>미디어 협조</li><li>해외 교류전</li><li>공간 브랜딩</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">05</span>
-          <div class="area-title">
-            <h3>PR &amp; Art Marketing<span class="kr">홍보 · 아트 마케팅</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>전시와 아트페어를 온라인·오프라인에서 알립니다. SNS 마케팅, 보도자료와 프레스 릴리즈 배포를 통해 작가와 전시가 관객에게 닿는 경로를 만듭니다.</p>
-            <ul class="tags"><li>SNS 마케팅</li><li>보도자료</li><li>프레스 릴리즈</li><li>전시 홍보</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">06</span>
-          <div class="area-title">
-            <h3>Design &amp; Branding<span class="kr">디자인 · 브랜딩</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>전시 도록·리플렛·포스터를 기획하고 인쇄합니다. 작가와 브랜드의 아이덴티티(BI/CI)를 디자인하여, 작품과 활동이 하나의 일관된 인상으로 읽히도록 정리합니다.</p>
-            <ul class="tags"><li>도록·리플렛</li><li>포스터</li><li>BI / CI</li><li>인쇄</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">07</span>
-          <div class="area-title">
-            <h3>Art Education<span class="kr">예술 교육</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>청소년과 일반 성인을 위한 문화예술 체험 프로그램을 운영하고, 지자체·기관·학교를 대상으로 맞춤형 강연과 워크숍을 기획·출강합니다. 배우는 일이 진로와 지역의 문화로 이어지도록 돕습니다.</p>
-            <ul class="tags"><li>문화예술 교육</li><li>체험 프로그램</li><li>강연</li><li>워크숍</li></ul>
-          </div>
-        </li>
-
-        <li class="area reveal">
-          <span class="area-num">08</span>
-          <div class="area-title">
-            <h3>Art Merchandise &amp; Distribution<span class="kr">아트상품 개발 · 유통</span></h3>
-          </div>
-          <div class="area-desc">
-            <p>작가의 원작을 기반으로 한정판 에디션·판화·아트 굿즈를 기획하고 제작합니다. 국내외 온·오프라인 유통 채널과 연결해, 작품이 관객의 일상으로 이어지도록 합니다.</p>
-            <ul class="tags"><li>한정판 에디션</li><li>판화</li><li>아트 굿즈</li><li>유통</li></ul>
-          </div>
-        </li>
+      <ol class="pillars reveal">
+        <li><a href="/business/#gallery-exhibition"><span class="num">01</span><h3>Gallery &amp; Exhibition<span>갤러리 · 전시</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#artist-management"><span class="num">02</span><h3>Artist Office &amp; Management<span>작가 오피스 · 매니지먼트</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#public-art"><span class="num">03</span><h3>건축물 미술장식품<span>Public Art &amp; Installation</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#art-consulting"><span class="num">04</span><h3>Art Consulting &amp; Project<span>아트 컨설팅 · 프로젝트</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#pr-marketing"><span class="num">05</span><h3>PR &amp; Art Marketing<span>홍보 · 아트 마케팅</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#design-branding"><span class="num">06</span><h3>Design &amp; Branding<span>디자인 · 브랜딩</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#art-education"><span class="num">07</span><h3>Art Education<span>예술 교육</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
+        <li><a href="/business/#art-merchandise"><span class="num">08</span><h3>Art Merchandise &amp; Distribution<span>아트상품 개발 · 유통</span></h3><span class="arw" aria-hidden="true">→</span></a></li>
       </ol>
     </div>
   </section>
 
-  <!-- ── Projects ──────────────────────────────────────────── -->
-  <section class="section" id="projects">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label">04 — Selected Projects</p>
-        <div>
-          <h2>현장에서 남긴 기록.</h2>
-          <p class="lead" style="margin-top:22px">전시 기획부터 컬렉션, 드라마 미술 협조, 건축물 미술장식품, 해외 교류까지. 티와이가 함께한 프로젝트의 일부입니다.</p>
-        </div>
-      </div>
-
-      <ol class="proj">
-        <li class="reveal">
-          <span class="cat">전시 기획</span>
-          <h3>갤러리 티와이 기획전<span class="en">Gallery Programs</span></h3>
-          <p>마산 창동 공간에서 이어온 자체 기획전과 윈도우 쇼룸 전시. 작가의 신작을 중심으로 기획·설치·리플렛 제작까지 직접 진행합니다.</p>
-          <span class="meta">연중</span>
-        </li>
-
-        <li class="reveal">
-          <span class="cat">아트 컬렉션</span>
-          <h3>기업·호텔·주거공간 컬렉션<span class="en">Collection Consulting</span></h3>
-          <p>공간의 성격과 예산에 맞춘 작품 선정과 배치, 아트 브랜딩. 작품이 공간의 인상으로 읽히도록 전체 흐름을 설계합니다.</p>
-          <span class="meta">상시</span>
-        </li>
-
-        <li class="reveal">
-          <span class="cat">미디어 협조</span>
-          <h3>KBS 드라마 미술 협조<span class="en">현재는 아름다워 · 커튼콜</span></h3>
-          <p>드라마 세트와 장면에 필요한 미술 작품의 협조와 협찬. &lsquo;현재는 아름다워&rsquo;와 &lsquo;커튼콜&rsquo;에서 화면 속 공간에 맞는 작품을 골라 제작 일정에 맞춰 지원했습니다.</p>
-          <span class="meta">KBS2</span>
-        </li>
-
-        <li class="reveal">
-          <span class="cat">건축물 미술장식품</span>
-          <h3>미술작품 시뮬레이션 · 심의 대응<span class="en">Public Art &amp; Installation</span></h3>
-          <p>건축물 미술작품의 작품 선정과 3D 시뮬레이션, 심의 자료 준비, 현장 설치. 건축주·설계사와 함께 실무 단위로 진행합니다.</p>
-          <span class="meta">전국</span>
-        </li>
-
-        <li class="reveal">
-          <span class="cat">해외 교류</span>
-          <h3>오사카 MOU 갤러리 교류전<span class="en">Exchange Exhibition</span></h3>
-          <p>일본 오사카의 MOU 갤러리와 교류전을 기획·진행하며, 지역 작가의 작업을 해외 관객에게 소개해 왔습니다.</p>
-          <span class="meta">Osaka</span>
-        </li>
-
-        <li class="reveal">
-          <span class="cat">예술 교육</span>
-          <h3>지역 학교·기관 문화예술 교육<span class="en">Art Education</span></h3>
-          <p>청소년 진로체험과 기관 대상 강연·워크숍을 기획·출강합니다. 배우는 일이 진로와 지역의 문화로 이어지도록 돕습니다.</p>
-          <span class="meta">경남</span>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- ── Art Exhibition archive ─────────────────────────────── -->
-  <!-- 전시 아카이브가 galleryty.com 으로 공개되면 아래 안내를 해당 링크로 교체 -->
-  <section class="section" id="exhibition">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label">05 — Art Exhibition</p>
-        <div>
-          <h2>전시 아카이브.</h2>
-          <p class="lead" style="margin-top:22px">갤러리 티와이가 기획하고 참여해 온 전시의 기록을 한곳에 모으고 있습니다.</p>
-        </div>
-      </div>
-
-      <div class="exh reveal">
-        <div>
-          <p class="exh-title">Gallery TY Exhibition Archive</p>
-          <p>2014년 통영에서 시작해 마산 창동으로 이어온 기획전과 참여 전시를 아카이브로 정리하고 있습니다. 전시 기록은 별도 사이트(galleryty.com)로 공개될 예정이며, 준비가 끝나면 이 자리에서 바로 연결됩니다.</p>
-        </div>
-        <dl class="exh-meta">
-          <div><dt>Status</dt><dd>준비 중</dd></div>
-          <div><dt>Archive</dt><dd>galleryty.com</dd></div>
-          <div><dt>Since</dt><dd>2014</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Contact ────────────────────────────────────────────── -->
-  <section class="section contact" id="contact">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label">06 — Contact</p>
-        <div>
-          <h2>전시, 작가, 프로젝트 —<br>무엇이든 이야기해 주세요.</h2>
-          <p style="margin-top:26px"><a class="mail-link" href="mailto:official@tyanc.net">official@tyanc.net</a></p>
-        </div>
-      </div>
-
-      <div class="contact-grid reveal">
-        <div class="contact-block">
-          <h4>Gallery</h4>
-          <address>
-            경남 창원시 마산합포구<br>동서북13길 17, 갤러리티와이
-          </address>
-          <div class="kv"><span>Hours</span>10:00 – 18:00</div>
-          <div class="kv"><span>Tel</span><a href="tel:+821064966084">010-6496-6084</a></div>
-          <a class="map-link" href="https://map.naver.com/p/search/%EA%B0%A4%EB%9F%AC%EB%A6%AC%ED%8B%B0%EC%99%80%EC%9D%B4" target="_blank" rel="noopener">지도에서 보기 →</a>
-        </div>
-
-        <div class="contact-block">
-          <h4>Office</h4>
-          <address>
-            경남 창원시 마산합포구<br>3.15대로 372-1, 3층 <span style="color:var(--muted)">옴스튜디오 오피스</span>
-          </address>
-          <div class="kv"><span>Tel</span><a href="tel:+82557135498">055-713-5498</a></div>
-        </div>
-
-        <div class="contact-block">
-          <h4>Online</h4>
-          <div class="kv"><span>Mail</span><a href="mailto:official@tyanc.net">official@tyanc.net</a></div>
-          <div class="kv"><span>Web</span><a href="https://tyanc.net">www.tyanc.net</a></div>
-        </div>
-      </div>
+  <!-- ── Closing ─────────────────────────────────────────────── -->
+  <section class="closing">
+    <div class="wrap reveal">
+      <p class="label">Contact</p>
+      <p class="statement" style="margin-top:.6em">전시, 작가, 프로젝트 —<br>무엇이든 이야기해 주세요.</p>
+      <p style="margin-top:clamp(26px,4vw,40px)"><a class="mail-link" href="mailto:official@tyanc.net">official@tyanc.net</a></p>
+      <p style="margin-top:clamp(22px,3vw,30px)"><a class="all-link" href="/contact/">연락처와 오시는 길 →</a></p>
     </div>
   </section>
 </main>
@@ -673,79 +190,18 @@ body.menu-open{overflow:hidden}
       <span><a href="mailto:official@tyanc.net">official@tyanc.net</a></span>
       <a class="to-top" href="#top">Back to top ↑</a>
     </div>
+    <nav class="footer-nav" aria-label="사이트 메뉴">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/business/">Business</a>
+      <a href="/projects/">Projects</a>
+      <a href="/exhibition/">Art Exhibition</a>
+      <a href="/contact/">Contact</a>
+    </nav>
     <p class="footer-note">티와이에이앤씨 주식회사 · 갤러리 티와이 &nbsp;·&nbsp; © 2026 TY A&amp;C. All rights reserved.</p>
   </div>
 </footer>
 
-<script>
-(function () {
-  var body = document.body,
-      header = document.getElementById('siteHeader'),
-      toggle = document.getElementById('navToggle'),
-      menu = document.getElementById('menu'),
-      reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* header state */
-  var onScroll = function () {
-    header.classList.toggle('is-scrolled', window.scrollY > 24);
-  };
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
-
-  /* menu */
-  function setMenu(open) {
-    body.classList.toggle('menu-open', open);
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    if (open) {
-      var first = menu.querySelector('a');
-      if (first) first.focus();
-    }
-  }
-  toggle.addEventListener('click', function () {
-    setMenu(!body.classList.contains('menu-open'));
-  });
-  menu.addEventListener('click', function (e) {
-    if (e.target.closest('a')) setMenu(false);
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && body.classList.contains('menu-open')) {
-      setMenu(false);
-      toggle.focus();
-    }
-  });
-
-  /* reveal on scroll */
-  var items = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !reduce) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          en.target.classList.add('is-in');
-          io.unobserve(en.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('is-in'); });
-  }
-
-  /* active nav — in-page links only */
-  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
-  var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-  if ('IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        var id = en.target.id;
-        links.forEach(function (a) {
-          a.setAttribute('aria-current', a.getAttribute('href') === '#' + id ? 'true' : 'false');
-        });
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    sections.forEach(function (s) { if (s) spy.observe(s); });
-  }
-})();
-</script>
+<script src="/assets/main.js"></script>
 </body>
 </html>
