@@ -3,26 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<title>QA2</title>
+<title>QA3</title>
 <style>
   body{margin:0;background:#ddd;font:12px/1.4 sans-serif;display:flex;gap:10px;padding:10px;align-items:flex-start}
   figure{margin:0}
   figcaption{padding:4px 0;color:#333}
-  iframe{width:390px;height:844px;border:0;background:#fff;display:block}
+  iframe{width:390px;height:820px;border:0;background:#fff;display:block}
 </style>
 </head>
 <body>
-  <figure><figcaption>business · areas 03–05</figcaption><iframe data-hash="business" data-scroll="900" title="b1"></iframe></figure>
-  <figure><figcaption>business · areas 06–08</figcaption><iframe data-hash="business" data-scroll="2300" title="b2"></iframe></figure>
-  <figure><figcaption>business · area 08 end</figcaption><iframe data-hash="business" data-scroll="3600" title="b3"></iframe></figure>
-  <figure><figcaption>contact · blocks + footer</figcaption><iframe data-hash="contact" data-scroll="500" title="c1"></iframe></figure>
+  <figure><figcaption>hero</figcaption><iframe data-hash="top" title="m1"></iframe></figure>
+  <figure><figcaption>menu open</figcaption><iframe data-hash="top" data-menu="1" title="m2"></iframe></figure>
+  <figure><figcaption>projects</figcaption><iframe data-hash="projects" title="m3"></iframe></figure>
+  <figure><figcaption>art exhibition</figcaption><iframe data-hash="exhibition" title="m4"></iframe></figure>
   <script>
     var t = Date.now();
     Array.prototype.forEach.call(document.querySelectorAll('iframe[data-hash]'), function (f, i) {
-      var y = parseInt(f.getAttribute('data-scroll'), 10) || 0;
       f.addEventListener('load', function () {
         try {
-          f.contentWindow.scrollTo({ top: y, left: 0, behavior: 'instant' });
+          if (f.getAttribute('data-menu')) {
+            f.contentDocument.getElementById('navToggle').click();
+          }
         } catch (e) {}
       });
       f.src = 'https://tyanc.net/?q=' + t + '-' + i + '#' + f.getAttribute('data-hash');
