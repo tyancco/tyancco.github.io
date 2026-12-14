@@ -110,6 +110,7 @@
         body: body.toString()
       }).then(function () {
         nlShow('구독 신청이 완료되었습니다. 새 소식이 준비되면 메일로 전해드릴게요.', 'ok');
+        nlForm.reset();
       }).catch(function () {
         nlShow('신청을 마치지 못했습니다. 잠시 후 다시 시도해 주세요.', 'err');
       }).finally(function () {
