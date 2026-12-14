@@ -289,7 +289,7 @@ body.menu-open{overflow:hidden}
   border:1px solid var(--line);padding:12px 20px;border-radius:999px;
 }
 .exh-hint b{font-weight:400;color:var(--ink)}
-a.exh-hint{color:var(--ink-soft);transition:border-color .35s var(--ease),color .35s var(--ease)}
+a.exh-hint{color:var(--ink-soft);text-transform:none;letter-spacing:.06em;font-size:.8rem;padding:14px 24px;transition:border-color .35s var(--ease),color .35s var(--ease)}
 a.exh-hint:hover{color:var(--ink);border-color:var(--ink)}
 a.exh-hint b{color:var(--ink)}
 .exh-meta dd a{border-bottom:1px solid var(--line-soft);transition:border-color .35s var(--ease)}
