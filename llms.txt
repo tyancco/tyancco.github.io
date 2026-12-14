@@ -47,7 +47,7 @@
 
 ## 전시 아카이브
 
-2014년 통영에서 시작해 마산 창동으로 이어진 전시 기록을 연도·작가별로 정리 중이며, 별도 아카이브(galleryty.com)로 공개할 예정이다. 현재 https://tyanc.net/exhibition/ 에서 안내한다.
+2014년 통영에서 시작해 마산 창동으로 이어진 전시 기록을 연도·작가별로 정리해 공식 아카이브 사이트 galleryty.com 에서 공개하고 있다. 안내 페이지는 https://tyanc.net/exhibition/ 이며, 아카이브는 https://galleryty.com/exhibition/ 에서 볼 수 있다.
 
 ## 연락처 · 오시는 길
 
@@ -63,7 +63,7 @@
 - [About](https://tyanc.net/about/): 연혁(2014 통영 → 2020 마산), 비전, 미션, 핵심 가치
 - [Business](https://tyanc.net/business/): 여덟 가지 사업 영역 상세
 - [Projects](https://tyanc.net/projects/): 프로젝트 아카이브 6건
-- [Art Exhibition](https://tyanc.net/exhibition/): 전시 아카이브 (준비 중)
+- [Art Exhibition](https://tyanc.net/exhibition/): 전시 아카이브 안내 — 전시 기록 69건을 galleryty.com 에서 공개
 - [Contact](https://tyanc.net/contact/): 주소, 전화, 이메일, 관람 시간
 - [개인정보처리방침](https://tyanc.net/privacy/): 뉴스레터 이메일의 수집·이용 목적, 보유 기간, 동의 거부 권리, 보호책임자
 

@@ -289,6 +289,11 @@ body.menu-open{overflow:hidden}
   border:1px solid var(--line);padding:12px 20px;border-radius:999px;
 }
 .exh-hint b{font-weight:400;color:var(--ink)}
+a.exh-hint{color:var(--ink-soft);transition:border-color .35s var(--ease),color .35s var(--ease)}
+a.exh-hint:hover{color:var(--ink);border-color:var(--ink)}
+a.exh-hint b{color:var(--ink)}
+.exh-meta dd a{border-bottom:1px solid var(--line-soft);transition:border-color .35s var(--ease)}
+.exh-meta dd a:hover{border-color:var(--ink)}
 
 /* ── Contact ──────────────────────────────────────────────────── */
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--line);padding-top:clamp(26px,3.4vw,38px)}
