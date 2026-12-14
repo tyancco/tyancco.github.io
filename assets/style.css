@@ -422,7 +422,7 @@ body.menu-open{overflow:hidden}
   .facts div{border-right:0;border-bottom:1px solid var(--line-soft);padding:16px 0}
   .facts div:last-child{border-bottom:0}
   .contact-grid{grid-template-columns:1fr}
-  .nl{grid-template-columns:1fr;gap:18px}
+  .nl{grid-template-columns:minmax(0,1fr);gap:18px}
   .nl-desc{max-width:none}
   .nl-title{font-size:1.02rem}
   .nl-btn em{display:none}
