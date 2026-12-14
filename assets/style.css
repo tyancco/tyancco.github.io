@@ -275,7 +275,7 @@ body.menu-open{overflow:hidden}
 /* 전시 페이지: 섹션 상단 괘선과 겹치지 않게 */
 .exh-section{padding-top:clamp(36px,4.6vw,64px)}
 .exh-section .exh{border-top:0;padding-top:0}
-.exh-title{font-family:var(--serif);font-weight:300;font-size:clamp(1.35rem,2.6vw,2.05rem);color:var(--ink);line-height:1.45;letter-spacing:-.015em;margin-bottom:.7em}
+.exh .exh-title{font-family:var(--serif);font-weight:300;font-size:clamp(1.35rem,2.6vw,2.05rem);color:var(--ink);line-height:1.45;letter-spacing:-.015em;margin-bottom:.7em}
 .exh p{font-size:.92rem;line-height:1.85}
 .exh-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-left:1px solid var(--line);padding-left:clamp(18px,2.6vw,34px);margin:0}
 .exh-meta dt{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.5em}
