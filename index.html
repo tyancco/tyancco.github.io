@@ -243,6 +243,14 @@ body.menu-open{overflow:hidden}
 .proj p{font-size:.88rem;line-height:1.8}
 .proj .meta{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:right;line-height:1.9}
 
+/* Exhibition archive */
+.exh{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);border-top:1px solid var(--line);padding-top:clamp(26px,3.4vw,38px)}
+.exh-title{font-family:var(--serif);font-weight:300;font-size:clamp(1.15rem,2vw,1.5rem);color:var(--ink);line-height:1.5;margin-bottom:.75em}
+.exh p{font-size:.92rem;line-height:1.85}
+.exh-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;border-left:1px solid var(--line);padding-left:clamp(18px,2.6vw,34px);margin:0}
+.exh-meta dt{font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:.5em}
+.exh-meta dd{margin:0;font-size:.86rem;color:var(--ink);line-height:1.7}
+
 /* Contact */
 .contact{border-top:1px solid var(--line)}
 .contact h2{font-size:clamp(1.9rem,4.6vw,3.3rem)}
@@ -298,6 +306,8 @@ body.menu-open{overflow:hidden}
   .proj li{grid-template-columns:1fr 1fr;row-gap:8px}
   .proj p{grid-column:1 / -1}
   .proj .meta{text-align:left}
+  .exh{grid-template-columns:1fr;gap:22px}
+  .exh-meta{border-left:0;padding-left:0;border-top:1px solid var(--line-soft);padding-top:20px}
 }
 @media (max-width:640px){
   body{font-size:15px;line-height:1.8}
@@ -327,6 +337,7 @@ body.menu-open{overflow:hidden}
     <a href="#about">About</a>
     <a href="#business">Business</a>
     <a href="#projects">Projects</a>
+    <a href="#exhibition">Art Exhibition</a>
     <a href="#contact">Contact</a>
   </nav>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">
@@ -339,7 +350,8 @@ body.menu-open{overflow:hidden}
     <li><a href="#about"><span>01</span>About</a></li>
     <li><a href="#business"><span>02</span>Business</a></li>
     <li><a href="#projects"><span>03</span>Projects</a></li>
-    <li><a href="#contact"><span>04</span>Contact</a></li>
+    <li><a href="#exhibition"><span>04</span>Art Exhibition</a></li>
+    <li><a href="#contact"><span>05</span>Contact</a></li>
   </ul>
   <div class="menu-foot">경남 창원시 마산합포구 동서북13길 17 &nbsp;·&nbsp; 010-6496-6084 &nbsp;·&nbsp; official@tyanc.net</div>
 </div>
@@ -582,11 +594,37 @@ body.menu-open{overflow:hidden}
     </div>
   </section>
 
+  <!-- ── Art Exhibition archive ─────────────────────────────── -->
+  <!-- 전시 아카이브가 galleryty.com 으로 공개되면 아래 안내를 해당 링크로 교체 -->
+  <section class="section" id="exhibition">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="label">05 — Art Exhibition</p>
+        <div>
+          <h2>전시 아카이브.</h2>
+          <p class="lead" style="margin-top:22px">갤러리 티와이가 기획하고 참여해 온 전시의 기록을 한곳에 모으고 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="exh reveal">
+        <div>
+          <p class="exh-title">Gallery TY Exhibition Archive</p>
+          <p>2014년 통영에서 시작해 마산 창동으로 이어온 기획전과 참여 전시를 아카이브로 정리하고 있습니다. 전시 기록은 별도 사이트(galleryty.com)로 공개될 예정이며, 준비가 끝나면 이 자리에서 바로 연결됩니다.</p>
+        </div>
+        <dl class="exh-meta">
+          <div><dt>Status</dt><dd>준비 중</dd></div>
+          <div><dt>Archive</dt><dd>galleryty.com</dd></div>
+          <div><dt>Since</dt><dd>2014</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
   <!-- ── Contact ────────────────────────────────────────────── -->
   <section class="section contact" id="contact">
     <div class="wrap">
       <div class="section-head reveal">
-        <p class="label">05 — Contact</p>
+        <p class="label">06 — Contact</p>
         <div>
           <h2>전시, 작가, 프로젝트 —<br>무엇이든 이야기해 주세요.</h2>
           <p style="margin-top:26px"><a class="mail-link" href="mailto:official@tyanc.net">official@tyanc.net</a></p>
