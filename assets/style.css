@@ -360,6 +360,35 @@ body.menu-open{overflow:hidden}
 .to-top{border-bottom:1px solid var(--line);padding-bottom:2px}
 .to-top:hover{color:var(--ink);border-color:var(--ink)}
 
+.footer-note a{border-bottom:1px solid var(--line);padding-bottom:1px;transition:border-color .35s var(--ease),color .35s var(--ease)}
+.footer-note a:hover{color:var(--ink);border-color:var(--ink)}
+
+/* ── Privacy policy ───────────────────────────────────────────── */
+.policy{border-top:1px solid var(--line)}
+.pol-item{display:grid;grid-template-columns:clamp(104px,13vw,176px) minmax(0,1fr);gap:clamp(14px,4vw,58px);padding:clamp(28px,3.6vw,46px) 0;border-bottom:1px solid var(--line-soft)}
+.pol-item:last-child{border-bottom:0}
+.pol-item>.label{padding-top:.5em}
+.pol-item h2{font-family:var(--sans);font-weight:400;font-size:clamp(1rem,1.55vw,1.2rem);line-height:1.6;letter-spacing:0}
+.pol-body{max-width:66ch}
+.pol-body p{font-size:.92rem;line-height:1.9}
+.pol-body p+p{margin-top:.9em}
+.pol-body ul{margin-top:.9em}
+.pol-body ul li{position:relative;padding-left:1.1em;font-size:.9rem;line-height:1.9;color:var(--ink-soft)}
+.pol-body ul li::before{content:"·";position:absolute;left:.15em;color:var(--muted)}
+.pol-body a{border-bottom:1px solid var(--line-soft)}
+.pol-body a:hover{border-color:var(--ink)}
+.pol-dl{border-top:1px solid var(--line);margin-top:1.2em}
+.pol-dl>div{display:grid;grid-template-columns:clamp(84px,9vw,132px) minmax(0,1fr);gap:clamp(8px,2vw,26px);padding:14px 0;border-bottom:1px solid var(--line-soft)}
+.pol-dl dt{font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);line-height:1.9;padding-top:.15em}
+.pol-dl dd{margin:0;font-size:.9rem;line-height:1.85;color:var(--ink-soft)}
+.pol-note{margin-top:1.2em;padding-left:clamp(14px,2vw,20px);border-left:1px solid var(--line);font-size:.8rem;color:var(--muted);line-height:1.9}
+@media (max-width:760px){
+  .pol-item{grid-template-columns:1fr;gap:10px;padding:26px 0}
+  .pol-item>.label{padding-top:0}
+  .pol-dl>div{grid-template-columns:1fr;gap:2px;padding:12px 0}
+  .pol-dl dt{padding-top:0}
+}
+
 /* ── Reveal ───────────────────────────────────────────────────── */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .reveal.is-in{opacity:1;transform:none}
