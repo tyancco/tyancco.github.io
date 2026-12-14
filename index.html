@@ -273,29 +273,7 @@ body.menu-open{overflow:hidden}
 }
 .artist-note h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.1rem,1.7vw,1.34rem)}
 .artist-note p{font-size:.9rem}
-.programs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,22px);margin-top:1.7em}
-.prog{border-top:1px solid var(--line);padding-top:15px}
-.prog .nm{font-family:var(--serif);font-size:1rem;color:var(--ink);letter-spacing:.02em}
-.prog .pr{font-family:var(--serif);font-weight:400;font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--ink);margin-top:.25em;line-height:1.4}
-.prog .pr small{font-family:var(--sans);font-weight:300;font-size:.68rem;letter-spacing:.06em;color:var(--muted);margin-left:.3em;white-space:nowrap}
-.prog .ds{font-size:.76rem;color:var(--muted);margin-top:.45em;line-height:1.7}
-.btn-dark{
-  display:inline-flex;align-items:center;gap:12px;border:1px solid var(--ink);color:var(--ink);
-  padding:14px 24px;font-family:var(--sans);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;line-height:1;
-  transition:background .45s var(--ease),color .45s var(--ease);
-}
-.btn-dark:hover{background:var(--ink);color:var(--paper)}
-.btn-dark .ar{transition:transform .45s var(--ease)}
-.btn-dark:hover .ar{transform:translateX(5px)}
-.rates{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:clamp(38px,5vw,56px)}
-.rate{background:var(--paper);padding:clamp(20px,2.6vw,30px)}
-.rate .term{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-.rate .price{font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,2.6vw,2.05rem);letter-spacing:-.01em;margin-top:.4em;color:var(--ink);line-height:1.3}
-.rate .price small{font-family:var(--sans);font-weight:300;font-size:.72rem;letter-spacing:.06em;color:var(--muted);margin-left:.6em;white-space:nowrap}
-.rate .unit{font-size:.78rem;color:var(--muted);margin-top:.55em}
-.rates-foot{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;align-items:baseline;font-size:.82rem;color:var(--muted)}
-.rates-foot b{font-weight:400;color:var(--ink);letter-spacing:.02em}
-.rental-cta .btn-dark{margin-top:.2em}
+
 
 /* Space */
 .space-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px)}
@@ -307,7 +285,9 @@ body.menu-open{overflow:hidden}
 .steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:.78rem;color:var(--muted);letter-spacing:.08em;min-width:2em}
 .rental-cta{margin-top:clamp(40px,6vw,64px);border-top:1px solid var(--line);padding-top:clamp(24px,3vw,32px);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:8px clamp(20px,4vw,50px);align-items:baseline}
 .rental-cta .label{grid-column:1 / -1;margin-bottom:.4em}
-.rental-tel{grid-column:1}
+.rental-tel{grid-column:1;font-family:var(--serif);font-weight:300;font-size:clamp(1.35rem,2.6vw,1.9rem);letter-spacing:.01em;color:var(--ink)}
+.rental-tel a{border-bottom:1px solid var(--line)}
+.rental-tel a:hover{border-color:var(--ink)}
 .rental-note{grid-column:2;font-size:.85rem;color:var(--muted);max-width:50ch}
 .rental-note a{border-bottom:1px solid var(--line-soft)}
 .rental-note a:hover{color:var(--ink);border-color:var(--ink)}
@@ -370,8 +350,6 @@ body.menu-open{overflow:hidden}
   .timeline li:last-child{border-bottom:0}
   .feature-visual{grid-template-columns:1fr 1fr;order:-1}
   .artist-note{grid-template-columns:1fr;gap:14px}
-  .programs{grid-template-columns:1fr;gap:14px}
-  .rates{grid-template-columns:1fr}
   .rental-cta{grid-template-columns:1fr}
   .rental-tel,.rental-note{grid-column:1}
 }
@@ -724,25 +702,7 @@ body.menu-open{overflow:hidden}
       <div class="artist-note reveal">
         <h3>Artist Office &amp; Management</h3>
         <div>
-          <p>티와이는 전속·파트너 작가와 함께 브랜딩, 행정, 공모·지원사업, 아트페어 참가까지 작가의 활동 전반을 함께합니다. 단기 프로젝트가 아닌 긴 호흡의 커리어 설계를 지향하며, 작가의 상황에 맞추어 세 가지 프로그램을 운영합니다.</p>
-          <div class="programs">
-            <div class="prog">
-              <p class="nm">Basic</p>
-              <p class="pr">250만 원<small>· 1년</small></p>
-              <p class="ds">매니지먼트 1년 프로그램</p>
-            </div>
-            <div class="prog">
-              <p class="nm">Core</p>
-              <p class="pr">450만 원<small>· 3년 · 25% 할인</small></p>
-              <p class="ds">장기 커리어 매니지먼트</p>
-            </div>
-            <div class="prog">
-              <p class="nm">Advanced</p>
-              <p class="pr">수익 쉐어<small>· Core 이후</small></p>
-              <p class="ds">Core 이수 작가 대상 파트너십</p>
-            </div>
-          </div>
-          <p style="margin-top:1.8em"><a class="btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSdY8oFu2qoR4igcqhsmTZl9gjGhm8k1KDwdsIwpOmah0TGpNA/viewform" target="_blank" rel="noopener">매니지먼트 상담 신청 <span class="ar" aria-hidden="true">→</span></a></p>
+          <p>티와이는 전속·파트너 작가와 함께 브랜딩, 행정, 공모·지원사업, 아트페어 참가까지 작가의 활동 전반을 함께합니다. 단기 프로젝트가 아닌 긴 호흡의 커리어 설계를 지향하며, 작가의 상황에 맞추어 1년 단위의 Basic 프로그램과 3년 단위의 Core 프로그램을 운영합니다.</p>
         </div>
       </div>
     </div>
@@ -776,7 +736,7 @@ body.menu-open{overflow:hidden}
           <p style="font-size:.86rem;color:var(--muted);margin-top:.4em">문의부터 철수까지, 일곱 단계로 진행됩니다.</p>
           <ol class="steps">
             <li>대관 문의</li>
-            <li>대관 신청 — 신청서·포트폴리오 제출</li>
+            <li>대관 신청 — 포트폴리오 제출</li>
             <li>계약서 작성 및 입금 안내</li>
             <li>실무 협의</li>
             <li>작품 반입 및 설치</li>
@@ -786,29 +746,10 @@ body.menu-open{overflow:hidden}
         </div>
       </div>
 
-      <div class="rates-block reveal">
-        <div class="rates">
-          <div class="rate">
-            <p class="term">7일 · 월 설치 / 일 철수</p>
-            <p class="price">35만 원</p>
-            <p class="unit">주 단위 전시 기본</p>
-          </div>
-          <div class="rate">
-            <p class="term">14일</p>
-            <p class="price">56만 원<small>10% 할인</small></p>
-            <p class="unit">2주 전시</p>
-          </div>
-        </div>
-        <div class="rates-foot">
-          <span><b>기본 제공</b> — A5 양면 엽서형 리플렛 100매 · 실외 벽면 현수막</span>
-          <span>일정과 전시 형태에 따라 조정될 수 있습니다</span>
-        </div>
-      </div>
-
       <div class="rental-cta reveal">
-        <p class="label">대관 신청</p>
-        <p class="rental-tel"><a class="btn-dark" href="https://docs.google.com/forms/d/e/1FAIpQLSevfH-Je5dXZ8f62QzK4Hof0zJaXS-ivDaFldcABVfcqvdNGw/viewform" target="_blank" rel="noopener">대관 신청하기 <span class="ar" aria-hidden="true">→</span></a></p>
-        <p class="rental-note">신청서를 남겨주시면 일정을 확인한 뒤 연락드립니다. 문의 <a href="tel:+821064966084">010-6496-6084</a> &nbsp;·&nbsp; <a href="mailto:official@tyanc.net">official@tyanc.net</a></p>
+        <p class="label">대관 문의</p>
+        <p class="rental-tel"><a href="tel:+821064966084">010-6496-6084</a></p>
+        <p class="rental-note">희망 일정과 포트폴리오를 함께 보내주시면, 전시 형태에 맞추어 일정과 조건을 안내드립니다. &nbsp;·&nbsp; <a href="mailto:official@tyanc.net">official@tyanc.net</a></p>
       </div>
     </div>
   </section>
