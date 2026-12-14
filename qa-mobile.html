@@ -12,10 +12,16 @@
 </style>
 </head>
 <body>
-  <figure><figcaption>390 · hero</figcaption><iframe src="https://tyanc.net/?q=1#top" title="mobile hero"></iframe></figure>
-  <figure><figcaption>390 · about</figcaption><iframe src="https://tyanc.net/?q=1#about" title="mobile about"></iframe></figure>
-  <figure><figcaption>390 · vision</figcaption><iframe src="https://tyanc.net/?q=1#vision" title="mobile vision"></iframe></figure>
-  <figure><figcaption>390 · business</figcaption><iframe src="https://tyanc.net/?q=1#business" title="mobile business"></iframe></figure>
-  <figure><figcaption>390 · contact</figcaption><iframe src="https://tyanc.net/?q=1#contact" title="mobile contact"></iframe></figure>
+  <figure><figcaption>390 · hero</figcaption><iframe data-hash="top" title="mobile hero"></iframe></figure>
+  <figure><figcaption>390 · about</figcaption><iframe data-hash="about" title="mobile about"></iframe></figure>
+  <figure><figcaption>390 · vision</figcaption><iframe data-hash="vision" title="mobile vision"></iframe></figure>
+  <figure><figcaption>390 · business</figcaption><iframe data-hash="business" title="mobile business"></iframe></figure>
+  <figure><figcaption>390 · contact</figcaption><iframe data-hash="contact" title="mobile contact"></iframe></figure>
+  <script>
+    var t = Date.now();
+    Array.prototype.forEach.call(document.querySelectorAll('iframe[data-hash]'), function (f, i) {
+      f.src = 'https://tyanc.net/?q=' + t + '-' + i + '#' + f.getAttribute('data-hash');
+    });
+  </script>
 </body>
 </html>
