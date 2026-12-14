@@ -356,9 +356,6 @@ body.menu-open{overflow:hidden}
 .footer-in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:baseline;justify-content:space-between;font-size:.72rem;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
 .footer-in a{text-transform:none;letter-spacing:.06em}
 .footer-in .fb{color:var(--ink);letter-spacing:.24em}
-.footer-nav{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;font-size:.72rem;letter-spacing:.12em}
-.footer-nav a{color:var(--muted);text-transform:uppercase;border-bottom:1px solid transparent;padding-bottom:2px;transition:color .3s,border-color .3s}
-.footer-nav a:hover,.footer-nav a[aria-current="page"]{color:var(--ink);border-color:var(--line)}
 .footer-note{margin-top:22px;font-size:.7rem;color:var(--muted);letter-spacing:.04em;text-transform:none;line-height:1.9}
 .to-top{border-bottom:1px solid var(--line);padding-bottom:2px}
 .to-top:hover{color:var(--ink);border-color:var(--ink)}
