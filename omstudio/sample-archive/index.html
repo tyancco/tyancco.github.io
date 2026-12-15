@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아카이브 룸 ARCHIVE ROOM — 전시 아카이브 | 옴 스튜디오 샘플 시안</title>
+<meta name="description" content="옴 스튜디오 OM STUDIO가 제작 방향을 보여드리기 위해 만든 가상의 전시 아카이브 샘플입니다. 실존하는 공간·전시·작가가 아닙니다.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@200;300;400&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#F6F3EC;color:#17150F;
+  font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-weight:300;font-size:16px;line-height:1.85;letter-spacing:.005em;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased}
+h1,h2,h3,h3,p,ul,ol,li,figure,dl,dt,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+::selection{background:#17150F;color:#F6F3EC}
+:focus-visible{outline:1px solid #17150F;outline-offset:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,52px)}
+.serif{font-family:"Noto Serif KR","Nanum Myeongjo",Georgia,serif}
+.mono{font-family:"Noto Sans KR",sans-serif;font-variant-numeric:tabular-nums}
+.lab{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#8A8272;font-weight:400}
+
+/* sample bar */
+.bar{background:#EDE8DB;border-bottom:1px solid rgba(23,21,15,.14);font-size:.74rem;line-height:1.6;color:#5C5646}
+.bar .inner{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:center;
+  max-width:1180px;margin:0 auto;padding:9px clamp(20px,5vw,52px)}
+.bar b{font-weight:500;color:#17150F;letter-spacing:.14em;text-transform:uppercase;font-size:.68rem}
+.bar a{color:#8A5A2B;border-bottom:1px solid rgba(138,90,43,.5);padding-bottom:1px;white-space:nowrap}
+
+/* header */
+.hd{position:sticky;top:0;z-index:40;background:rgba(246,243,236,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(23,21,15,.12)}
+.hd .inner{display:flex;align-items:center;justify-content:space-between;gap:20px;
+  max-width:1180px;margin:0 auto;padding:14px clamp(20px,5vw,52px)}
+.brand{display:flex;align-items:baseline;gap:.65em}
+.brand .en{font-family:"Noto Serif KR",serif;font-size:1.06rem;letter-spacing:.22em}
+.brand .ko{font-size:.66rem;letter-spacing:.16em;color:#8A8272}
+.nav{display:flex;gap:20px}
+.nav a{font-size:.78rem;letter-spacing:.06em;color:#544E42;padding:4px 0;border-bottom:1px solid transparent;transition:.3s}
+.nav a:hover{color:#17150F;border-color:#17150F}
+
+/* hero */
+.hero{padding:clamp(48px,7vw,88px) 0 clamp(28px,4vw,44px);border-bottom:1px solid rgba(23,21,15,.12)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(26px,5vw,64px);align-items:end}
+.hero h1{font-family:"Noto Serif KR",serif;font-weight:300;font-size:clamp(1.95rem,4.6vw,3.4rem);
+  line-height:1.34;letter-spacing:-.025em;margin-top:.5em}
+.hero h1 em{font-style:normal;border-bottom:1px solid rgba(23,21,15,.4)}
+.hero p.lead{margin-top:clamp(16px,2.4vw,24px);max-width:46ch;font-size:1rem;line-height:1.95;color:#4A4438}
+.hero .count{border-top:1px solid rgba(23,21,15,.22);padding-top:clamp(14px,2.2vw,20px)}
+.hero .count div{display:grid;grid-template-columns:5.6em minmax(0,1fr);align-items:baseline;gap:1em;padding:.55em 0;border-bottom:1px solid rgba(23,21,15,.1)}
+.hero .count b{font-family:"Noto Serif KR",serif;font-weight:400;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.1;
+  letter-spacing:-.02em}
+.hero .count span{font-size:.84rem;color:#544E42;line-height:1.7}
+
+/* section shell */
+section{padding:clamp(46px,6.4vw,84px) 0;border-bottom:1px solid rgba(23,21,15,.12)}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 30px;margin-bottom:clamp(22px,3.4vw,36px)}
+.head h2{font-family:"Noto Serif KR",serif;font-weight:300;font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.4;letter-spacing:-.02em}
+.head h2 span{margin-left:.7em}
+.head p{font-size:.84rem;color:#8A8272;max-width:44ch}
+
+/* now block */
+.nowBlock{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(22px,4vw,54px);align-items:start}
+.nowBlock .poster{border:1px solid rgba(23,21,15,.26);overflow:hidden;background:#EDE8DB}
+.nowBlock h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:clamp(1.35rem,2.6vw,1.8rem);line-height:1.4}
+.nowBlock .sub{font-size:.9rem;color:#544E42;margin-top:.5em}
+.nowBlock p.body{margin-top:1.1em;font-size:.95rem;line-height:1.95;color:#3F3A30;max-width:56ch}
+.dl{margin-top:clamp(18px,2.6vw,26px);border-top:1px solid rgba(23,21,15,.14)}
+.dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:.62em 0;border-bottom:1px solid rgba(23,21,15,.08);font-size:.88rem}
+.dl dt{color:#8A8272;letter-spacing:.06em;font-size:.78rem}
+.dl dd{color:#2B2820}
+
+/* index */
+.years{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:clamp(18px,2.6vw,26px)}
+.years button{font:inherit;font-size:.78rem;letter-spacing:.1em;padding:6px 14px;border:1px solid rgba(23,21,15,.22);
+  background:none;color:#544E42;border-radius:999px;cursor:pointer;transition:.25s}
+.years button[aria-pressed="true"]{background:#17150F;border-color:#17150F;color:#F6F3EC}
+.yeargroup+.yeargroup{margin-top:clamp(26px,4vw,40px)}
+.yeargroup h3{display:flex;align-items:baseline;gap:.8em;font-family:"Noto Serif KR",serif;font-weight:400;
+  font-size:1.05rem;letter-spacing:.08em;padding-bottom:.7em;border-bottom:1px solid rgba(23,21,15,.22)}
+.yeargroup h3 span{font-size:.7rem;letter-spacing:.16em;color:#8A8272;font-family:"Noto Sans KR",sans-serif}
+.rows{list-style:none}
+.row{display:grid;grid-template-columns:64px minmax(0,1.5fr) minmax(0,1fr) 10.5em;gap:clamp(12px,2.4vw,26px);
+  align-items:center;padding:clamp(12px,1.8vw,18px) 0;border-bottom:1px solid rgba(23,21,15,.1);transition:background .3s}
+.row:hover{background:rgba(23,21,15,.03)}
+.row .th{width:64px;height:auto;border:1px solid rgba(23,21,15,.2)}
+.row .ti{font-family:"Noto Serif KR",serif;font-size:clamp(1rem,1.5vw,1.14rem);line-height:1.5;color:#17150F}
+.row .ar{font-size:.86rem;color:#544E42}
+.row .dt{font-size:.82rem;color:#8A8272;font-variant-numeric:tabular-nums;text-align:right}
+.row .tag{display:inline-block;margin-left:.6em;font-size:.66rem;letter-spacing:.1em;color:#8A5A2B;
+  border:1px solid rgba(138,90,43,.35);border-radius:999px;padding:2px 8px;vertical-align:middle}
+.hidden{display:none!important}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(23,21,15,.22)}
+.stats li{padding:clamp(18px,2.4vw,26px) clamp(12px,2vw,22px) 0 0;border-right:1px solid rgba(23,21,15,.1)}
+.stats li:last-child{border-right:0}
+.stats b{display:block;font-family:"Noto Serif KR",serif;font-weight:400;font-size:clamp(1.3rem,2.4vw,1.7rem);line-height:1.3}
+.stats span{display:block;margin-top:.4em;font-size:.82rem;color:#8A8272}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4vw,60px)}
+.about-grid p{font-size:.95rem;line-height:2;color:#3F3A30}
+.about-grid p+p{margin-top:1em}
+.about-foot{margin-top:clamp(20px,3vw,30px);padding-top:clamp(16px,2.4vw,22px);border-top:1px solid rgba(23,21,15,.14);
+  font-size:.84rem;color:#8A8272;line-height:1.9}
+
+/* cta */
+.cta{padding:clamp(40px,5.4vw,72px) 0;background:#1B1913;color:#EFEADC;border-bottom:0}
+.cta .in{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:22px}
+.cta h2{font-family:"Noto Serif KR",serif;font-weight:200;font-size:clamp(1.4rem,3.2vw,2.1rem);line-height:1.5;color:#EFEADC}
+.cta p{font-size:.9rem;color:rgba(239,234,220,.7);margin-top:.9em;max-width:46ch;line-height:1.9}
+.cta a.btn{display:inline-flex;align-items:center;gap:.6em;border:1px solid rgba(239,234,220,.4);padding:14px 22px;
+  font-size:.9rem;color:#EFEADC;border-radius:2px;transition:.3s}
+.cta a.btn:hover{background:rgba(239,234,220,.1)}
+
+/* footer */
+.ft{background:#F6F3EC;font-size:.78rem;line-height:1.95;color:#8A8272;padding:clamp(24px,3.4vw,36px) 0}
+.ft .row{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.ft b{font-weight:400;color:#544E42}
+.ft a{color:#8A5A2B;border-bottom:1px solid rgba(138,90,43,.4);padding-bottom:1px}
+
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr;gap:clamp(24px,5vw,34px)}
+  .hero .now img{width:min(150px,38vw)}
+  .nowBlock{grid-template-columns:1fr;gap:clamp(20px,4vw,28px)}
+  .nowBlock .poster{max-width:300px}
+  .about-grid{grid-template-columns:1fr;gap:18px}
+  .row{grid-template-columns:48px minmax(0,1fr);row-gap:4px}
+  .row .th{width:48px}
+  .row .ar{grid-column:2;font-size:.82rem}
+  .row .dt{grid-column:2;text-align:left;font-size:.78rem;margin-top:2px}
+  .nav a:nth-child(3){display:none}
+  .brand .ko{display:none}
+  .brand .en{white-space:nowrap}
+}
+@media (max-width:620px){
+  .hd .inner{padding:11px clamp(16px,4vw,24px);gap:12px}
+  .brand .en{font-size:.9rem;letter-spacing:.14em}
+  .nav{gap:11px}
+  .nav a{font-size:.72rem;white-space:nowrap}
+  .nav a:nth-child(1){display:none}
+}
+@media (max-width:560px){
+  .bar .inner{padding:9px clamp(16px,4vw,24px)}
+  .stats{grid-template-columns:1fr}
+  .stats li{border-right:0;border-bottom:1px solid rgba(23,21,15,.1);padding:16px 0 14px}
+  .stats li:last-child{border-bottom:0}
+  .cta .in{display:block}
+  .cta a.btn{margin-top:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="inner">
+    <span><b>SAMPLE 02 · 가상 샘플</b> — 옴 스튜디오가 제작 방향을 보여드리기 위해 만든 전시 아카이브 시안입니다. 공간·전시·작가는 모두 실존하지 않습니다.</span>
+    <a href="/omstudio/">← 옴 스튜디오로 돌아가기</a>
+  </div>
+</div>
+
+<header class="hd">
+  <div class="inner">
+    <a class="brand" href="#top">
+      <span class="en">ARCHIVE ROOM</span>
+      <span class="ko">아카이브 룸</span>
+    </a>
+    <nav class="nav" aria-label="페이지 안내">
+      <a href="#now">현재 전시</a>
+      <a href="#index">전시 기록</a>
+      <a href="#about">소개</a>
+      <a href="#cta">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="lab">Exhibition Archive · 가상의 공간</p>
+          <h1>전시의 기록을,<br><em>다시 읽을 수 있게.</em></h1>
+          <p class="lead">2019년 개관 이후의 전시를 연도별로 정리한 아카이브입니다. 지난 전시의 포스터·작가·기간과 함께, 다시 보고 싶은 전시를 찾을 수 있도록 색인을 두었습니다.</p>
+        </div>
+        <div class="count">
+          <div><b>38회</b><span>2019년 개관 이후 누적 전시</span></div>
+          <div><b>52명</b><span>함께한 작가</span></div>
+          <div><b>2019</b><span>아카이브 룸 개관</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="now">
+    <div class="wrap">
+      <div class="head">
+        <h2>현재 전시 <span class="lab">Now</span></h2>
+        <p>진행 중인 전시의 포스터와 기본 정보를 가장 앞에 두었습니다.</p>
+      </div>
+      <div class="nowBlock">
+        <div class="poster"><img src="posters/p01.svg" width="900" height="1200" alt="전시 「잔광」 포스터"></div>
+        <div>
+          <h3>잔광 <span style="font-size:.62em;color:#8A8272">Afterglow</span></h3>
+          <p class="sub">윤서진 개인전</p>
+          <p class="body">해가 진 뒤 표면에 남은 빛을 그린 「잔광」 연작 8점을 소개합니다. 같은 크기의 캔버스를 한 벽에 나란히 걸어 하나의 지평선처럼 이어지도록 구성했습니다. 전시 기간 중 작가와의 대화가 한 차례 진행됩니다.</p>
+          <dl class="dl">
+            <div><dt>기간</dt><dd>2026.11.07(토) — 12.13(일)</dd></div>
+            <div><dt>관람</dt><dd>화–일 11:00 — 19:00 / 월요일 휴관</dd></div>
+            <div><dt>장소</dt><dd>아카이브 룸 (가상의 공간)</dd></div>
+            <div><dt>입장</dt><dd>무료</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="index">
+    <div class="wrap">
+      <div class="head">
+        <h2>전시 기록 <span class="lab">Index</span></h2>
+        <p>연도를 눌러 지난 전시를 확인할 수 있습니다. 전시별 소개 페이지가 늘어나도 이 색인은 그대로 유지됩니다.</p>
+      </div>
+
+      <div class="years" role="group" aria-label="연도 선택">
+        <button type="button" data-filter="all" aria-pressed="true">전체</button>
+        <button type="button" data-filter="2026" aria-pressed="false">2026</button>
+        <button type="button" data-filter="2025" aria-pressed="false">2025</button>
+        <button type="button" data-filter="2024" aria-pressed="false">2024</button>
+      </div>
+
+      <div class="yeargroup" data-year="2026">
+        <h3>2026 <span>4 Exhibitions</span></h3>
+        <ul class="rows">
+          <li class="row">
+            <img class="th" src="posters/p01.svg" width="900" height="1200" alt="">
+            <span class="ti">잔광 <span class="tag">개인</span></span>
+            <span class="ar">윤서진</span>
+            <span class="dt">11.07 — 12.13</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p02.svg" width="900" height="1200" alt="">
+            <span class="ti">회수된 문장 <span class="tag">기획</span></span>
+            <span class="ar">5인 · 김도윤 외</span>
+            <span class="dt">08.15 — 09.27</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p03.svg" width="900" height="1200" alt="">
+            <span class="ti">겨울의 색인 <span class="tag">소장품</span></span>
+            <span class="ar">아카이브 룸 소장품</span>
+            <span class="dt">01.10 — 02.21</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p04.svg" width="900" height="1200" alt="">
+            <span class="ti">표면, 두 겹 <span class="tag">2인</span></span>
+            <span class="ar">김도윤 · 이한별</span>
+            <span class="dt">03.14 — 04.26</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="yeargroup" data-year="2025">
+        <h3>2025 <span>3 Exhibitions</span></h3>
+        <ul class="rows">
+          <li class="row">
+            <img class="th" src="posters/p06.svg" width="900" height="1200" alt="">
+            <span class="ti">낮은 방 <span class="tag">개인</span></span>
+            <span class="ar">이한별</span>
+            <span class="dt">10.04 — 11.16</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p07.svg" width="900" height="1200" alt="">
+            <span class="ti">여름의 기울기 <span class="tag">기획</span></span>
+            <span class="ar">4인 · 박서우 외</span>
+            <span class="dt">06.14 — 07.27</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p05.svg" width="900" height="1200" alt="">
+            <span class="ti">다시, 방 <span class="tag">개관전</span></span>
+            <span class="ar">아카이브 룸 리오픈</span>
+            <span class="dt">03.22 — 05.04</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="yeargroup" data-year="2024">
+        <h3>2024 <span>3 Exhibitions</span></h3>
+        <ul class="rows">
+          <li class="row">
+            <img class="th" src="posters/p09.svg" width="900" height="1200" alt="">
+            <span class="ti">유리 위의 문장 <span class="tag">개인</span></span>
+            <span class="ar">서하람</span>
+            <span class="dt">09.07 — 10.20</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p10.svg" width="900" height="1200" alt="">
+            <span class="ti">첫 번째 방 <span class="tag">기획</span></span>
+            <span class="ar">12인 · 그룹전</span>
+            <span class="dt">05.18 — 06.30</span>
+          </li>
+          <li class="row">
+            <img class="th" src="posters/p08.svg" width="900" height="1200" alt="">
+            <span class="ti">밤의 표본 <span class="tag">개인</span></span>
+            <span class="ar">윤서진</span>
+            <span class="dt">02.03 — 03.10</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="head">
+        <h2>소개 <span class="lab">About</span></h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>아카이브 룸은 전시가 끝난 뒤에도 기록이 남는 공간을 목표로 합니다. 포스터, 작가 소개, 전시 기간과 함께 당시의 글과 사진을 한 페이지에 모아 두고, 다시 찾아볼 수 있도록 연도별 색인을 운영합니다.</p>
+          <p>이 페이지는 그 기록을 웹에서 가장 읽기 쉬운 형태로 옮긴 아카이브입니다. 전시가 늘어나도 목록이 무너지지 않도록 연도와 성격(개인·기획·소장품)으로 나누었습니다.</p>
+        </div>
+        <div>
+          <p>모바일에서도 전시명과 기간이 먼저 읽히도록 순서를 잡았고, 포스터는 원본 비율 그대로 두었습니다. 전시 소개 페이지가 추가되어도 색인은 자동으로 정리되는 구조로 확장할 수 있습니다.</p>
+          <div class="about-foot">
+            아카이브 룸은 가상의 공간입니다 · 주소·연락처·전시 정보 모두 샘플용으로 만든 내용입니다.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="cta">
+    <div class="wrap in">
+      <div>
+        <p class="lab" style="color:rgba(239,234,220,.6)">Contact</p>
+        <h2>전시를 기록하는 사이트가<br>필요하시다면.</h2>
+        <p>옴 스튜디오는 전시 아카이브와 작가 포트폴리오를 같은 결로 만들 수 있습니다. 전시 목록과 이미지만 정리해 주시면 됩니다.</p>
+      </div>
+      <a class="btn" href="/omstudio/#contact">옴 스튜디오에 문의하기 <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="row">
+      <p><b>SAMPLE 02 — 아카이브 룸 (가상의 공간)</b><br>이 페이지는 옴 스튜디오 OM STUDIO가 전시 아카이브 제작 방향을 보여드리기 위해 만든 가상의 샘플 시안입니다.</p>
+      <p><a href="/omstudio/">옴 스튜디오 /omstudio/ 로 돌아가기</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.years button');
+  var groups = document.querySelectorAll('.yeargroup');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-filter');
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      groups.forEach(function (g) {
+        var on = (f === 'all' || g.getAttribute('data-year') === f);
+        g.classList.toggle('hidden', !on);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
