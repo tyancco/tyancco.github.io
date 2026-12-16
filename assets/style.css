@@ -374,6 +374,7 @@ a.exh-hint b{color:var(--ink)}
 .pol-item:last-child{border-bottom:0}
 .pol-item>.label{padding-top:.5em}
 .pol-item h2{font-family:var(--sans);font-weight:400;font-size:clamp(1rem,1.55vw,1.2rem);line-height:1.6;letter-spacing:0}
+.pol-body h3{font-family:var(--sans);font-weight:500;font-size:.95rem;line-height:1.7;letter-spacing:0;margin:1.7em 0 .3em}
 .pol-body{max-width:66ch}
 .pol-body p{font-size:.92rem;line-height:1.9}
 .pol-body p+p{margin-top:.9em}

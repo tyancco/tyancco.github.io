@@ -126,6 +126,8 @@ body.menu-open{overflow:hidden}
   transition:color .35s var(--ease),border-color .35s var(--ease)
 }
 .btn-ghost:hover{color:var(--ink);border-color:var(--ink)}
+.hero-quick{margin-top:16px;font-size:.82rem;line-height:1.8;color:var(--muted);max-width:40ch}
+.hero-quick b{font-weight:500;color:var(--ink-soft)}
 
 .hero-visual{justify-self:center;width:100%;max-width:290px}
 .hero-visual .frame{
@@ -305,6 +307,12 @@ body.menu-open{overflow:hidden}
 .contact-grid a{border-bottom:1px solid rgba(243,239,231,.28);transition:border-color .35s var(--ease)}
 .contact-grid a:hover{border-color:var(--cream)}
 .contact-note{margin-top:clamp(24px,3.4vw,36px);font-size:.82rem;line-height:1.9;color:rgba(243,239,231,.55);max-width:62ch}
+.contact-quick{margin-top:clamp(18px,2.4vw,24px);font-size:.82rem;line-height:1.9;color:rgba(243,239,231,.62);max-width:60ch}
+.contact-quick b{font-weight:500;color:rgba(243,239,231,.85)}
+.contact-quick a{border-bottom:1px solid rgba(243,239,231,.32)}
+.contact-quick a:hover{border-color:var(--cream)}
+.foot-bottom a{border-bottom:1px solid var(--line-soft)}
+.foot-bottom a:hover{border-color:var(--ink)}
 
 /* ── Footer ───────────────────────────────────────────────────── */
 .site-footer{background:var(--paper);border-top:1px solid var(--line);padding:clamp(32px,4.2vw,52px) 0 clamp(28px,3.6vw,44px)}

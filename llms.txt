@@ -65,7 +65,7 @@
 - [Projects](https://tyanc.net/projects/): 프로젝트 아카이브 6건
 - [Art Exhibition](https://tyanc.net/exhibition/): 전시 아카이브 안내 — 전시 기록 69건을 galleryty.com 에서 공개
 - [Contact](https://tyanc.net/contact/): 주소, 전화, 이메일, 관람 시간
-- [개인정보처리방침](https://tyanc.net/privacy/): 뉴스레터 이메일의 수집·이용 목적, 보유 기간, 동의 거부 권리, 보호책임자
+- [개인정보처리방침](https://tyanc.net/privacy/): 뉴스레터 이메일과 간편 문의 폼(연락처·문의 유형·문의 내용)의 수집 항목·이용 목적·보유 기간, 처리 위탁(Google Forms), 동의 거부 권리, 보호책임자
 
 ## 인용 시 참고
 
