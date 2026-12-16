@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@200;300;400&display=swap">
-<link rel="stylesheet" href="/omstudio/style.css?v=5">
+<link rel="stylesheet" href="/omstudio/style.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -281,7 +281,7 @@
             한자리에서 읽히는 맞춤형 웹포트폴리오를 만듭니다.
           </p>
           <div class="hero-actions">
-            <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQ3B99ixMIRq85pkjAHBlosroVD3rIQMXbjRalYn0ChlVa7w/viewform" target="_blank" rel="noopener">1분 간편 문의하기 <span class="arw" aria-hidden="true">→</span></a>
+            <a class="btn" href="#inquiry-form">1분 간편 문의하기 <span class="arw" aria-hidden="true">→</span></a>
             <a class="btn-ghost" href="#cases">샘플 시안 보기</a>
           </div>
           <p class="hero-quick"><b>세 칸 · 1분</b> — 문의 유형과 연락처, 한 줄 내용만 적으면 끝납니다.</p>
@@ -650,12 +650,62 @@
       <p class="label">08 — Contact</p>
       <h2 id="contact-title">작가님의 작업에 맞는 구조부터<br>함께 정리하겠습니다.</h2>
       <p class="contact-lead">작품 링크나 약력, 원하시는 방향을 편하게 보내주세요. 웹포트폴리오와 전시 홍보물·도록을 함께 문의하셔도 됩니다. 자료를 보고 필요한 구성과 일정, 비용을 정리해 답변드립니다.</p>
+      <form class="inq" id="inquiry-form" data-inquiry novalidate
+            data-form-action="https://docs.google.com/forms/d/e/1FAIpQLSfQ3B99ixMIRq85pkjAHBlosroVD3rIQMXbjRalYn0ChlVa7w/formResponse"
+            data-entry-contact="entry.2141678149"
+            data-entry-type="entry.1602423837"
+            data-entry-message="entry.1434148203"
+            data-entry-name="entry.119517634"
+            data-entry-consent="entry.1701867693"
+            data-consent-value="위 개인정보 수집·이용 안내(회신 완료 후 1년 보관 및 Google Forms 위탁)에 동의합니다.">
+        <div class="inq-head">
+          <p class="inq-label">Quick Inquiry <span aria-hidden="true">·</span> 간편 문의</p>
+          <p class="inq-lead">연락처와 문의 유형, 한 줄 내용만 적으면 접수됩니다. 성함은 비워 두셔도 됩니다.</p>
+        </div>
+        <div class="inq-row">
+          <div class="inq-field">
+            <label for="inq-contact">연락처 <em>이메일 또는 인스타그램 아이디</em><span class="req" aria-hidden="true">*</span></label>
+            <input id="inq-contact" name="contact" type="text" required maxlength="200" placeholder="이메일 주소 또는 @아이디" autocomplete="email">
+          </div>
+          <div class="inq-field">
+            <label for="inq-name">성함 또는 활동명 <em>선택</em></label>
+            <input id="inq-name" name="name" type="text" maxlength="100" placeholder="답변드릴 때 부를 이름" autocomplete="name">
+          </div>
+        </div>
+        <fieldset class="inq-field inq-type">
+          <legend>문의 유형<span class="req" aria-hidden="true">*</span></legend>
+          <div class="inq-options">
+            <label><input type="radio" name="type" value="전시 홍보 웹페이지 (옴 스튜디오)" required><span>전시 홍보 웹페이지<em>옴 스튜디오</em></span></label>
+            <label><input type="radio" name="type" value="작가 포트폴리오 제작 (옴 스튜디오)" required><span>작가 포트폴리오 제작<em>옴 스튜디오</em></span></label>
+            <label><input type="radio" name="type" value="작품 소장·전시 문의 (갤러리 티와이)" required><span>작품 소장·전시 문의<em>갤러리 티와이</em></span></label>
+            <label><input type="radio" name="type" value="아티스트 매니지먼트·협업 (TY A&amp;C)" required><span>아티스트 매니지먼트·협업<em>TY A&amp;C</em></span></label>
+            <label><input type="radio" name="type" value="기타 문의" required><span>기타 문의</span></label>
+          </div>
+        </fieldset>
+        <div class="inq-field">
+          <label for="inq-message">한 줄 문의<span class="req" aria-hidden="true">*</span></label>
+          <textarea id="inq-message" name="message" rows="4" required maxlength="2000" placeholder="간단히 편하게 남겨 주세요. 한두 문장이면 충분합니다."></textarea>
+        </div>
+        <label class="inq-consent">
+          <input type="checkbox" name="consent" required>
+          <span>위 개인정보 수집·이용 안내(회신 완료 후 1년 보관 및 Google Forms 위탁)에 동의합니다. 자세한 내용은 <a href="https://tyanc.net/privacy/" target="_blank" rel="noopener">개인정보처리방침</a>을 확인해 주세요.</span>
+        </label>
+        <p class="inq-msg" role="alert" aria-live="assertive"></p>
+        <div class="inq-actions">
+          <button class="btn inq-submit" type="submit">문의 접수하기 <span class="arw" aria-hidden="true">→</span></button>
+          <span class="inq-secure">Google Forms로 안전하게 접수됩니다</span>
+        </div>
+      </form>
+      <div class="inq-done" id="inquiry-done" role="status" tabindex="-1" hidden>
+        <p class="inq-done-label">문의 접수 완료</p>
+        <p class="inq-done-title">문의가 접수되었습니다.</p>
+        <p class="inq-done-text">내용을 확인한 뒤 남겨 주신 연락처로 순서대로 답변드립니다.</p>
+      </div>
       <div class="contact-channels">
-        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQ3B99ixMIRq85pkjAHBlosroVD3rIQMXbjRalYn0ChlVa7w/viewform" target="_blank" rel="noopener">1분 간편 문의하기 <span class="arw" aria-hidden="true">→</span></a>
         <a class="btn-line" href="mailto:omstudio@tyanc.net?subject=%EC%9B%B9%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4%20%EC%A0%9C%EC%9E%91%20%EB%AC%B8%EC%9D%98">메일로 문의하기</a>
         <a class="btn-line" href="tel:+82557135498">전화 055-713-5498</a>
       </div>
-      <p class="contact-quick">문의 폼은 <b>연락처 · 문의 유형 · 한 줄 문의</b> 세 칸만 채우면 접수됩니다. 성함은 비워 두셔도 됩니다. 폼은 Google Forms로 접수되며, 입력하신 내용은 답변 목적으로만 사용합니다. 자세한 내용은 <a href="https://tyanc.net/privacy/" target="_blank" rel="noopener">개인정보처리방침</a>을 참고해 주세요.</p>
+      <p class="contact-quick">폼 접수는 Google Forms를 통해 처리되며, 입력하신 내용은 답변 목적으로만 사용합니다. 자세한 내용은 <a href="https://tyanc.net/privacy/" target="_blank" rel="noopener">개인정보처리방침</a>을 참고해 주세요.</p>
       <div class="contact-grid">
         <div>
           <h4>Mail</h4>
@@ -732,6 +782,73 @@
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* 간편 문의 폼 — Google Forms로 페이지 이탈 없이 전송 */
+  var inq = document.getElementById('inquiry-form');
+  if (inq) {
+    var inqMsg = inq.querySelector('.inq-msg'),
+        inqBtn = inq.querySelector('.inq-submit'),
+        inqDone = document.getElementById('inquiry-done'),
+        inqBusy = false,
+        fContact = inq.querySelector('[name="contact"]'),
+        fName = inq.querySelector('[name="name"]'),
+        fMessage = inq.querySelector('[name="message"]'),
+        fConsent = inq.querySelector('[name="consent"]'),
+        fRadios = inq.querySelectorAll('input[name="type"]');
+
+    function inqShow(text, isErr) {
+      if (!inqMsg) return;
+      inqMsg.textContent = text || '';
+      inqMsg.classList.toggle('is-err', !!isErr);
+    }
+    function inqClear() {
+      inqShow('');
+      fContact.removeAttribute('aria-invalid');
+      fMessage.removeAttribute('aria-invalid');
+    }
+    inq.addEventListener('input', inqClear);
+    inq.addEventListener('change', inqClear);
+    inq.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (inqBusy) return;
+      inqClear();
+      var contact = (fContact.value || '').trim(),
+          message = (fMessage.value || '').trim(),
+          type = inq.querySelector('input[name="type"]:checked'),
+          action = inq.getAttribute('data-form-action');
+
+      if (!contact) { inqShow('연락처(이메일 또는 인스타그램 아이디)를 입력해 주세요.', true); fContact.setAttribute('aria-invalid', 'true'); fContact.focus(); return; }
+      if (!type) { inqShow('문의 유형을 선택해 주세요.', true); if (fRadios[0]) fRadios[0].focus(); return; }
+      if (!message) { inqShow('한 줄 문의 내용을 입력해 주세요.', true); fMessage.setAttribute('aria-invalid', 'true'); fMessage.focus(); return; }
+      if (!fConsent.checked) { inqShow('개인정보 수집·이용에 동의해 주셔야 문의를 접수할 수 있습니다.', true); fConsent.focus(); return; }
+      if (!action) { inqShow('지금은 접수를 받을 수 없습니다. omstudio@tyanc.net으로 연락 주세요.', true); return; }
+
+      var body = new URLSearchParams();
+      body.append(inq.getAttribute('data-entry-contact'), contact);
+      body.append(inq.getAttribute('data-entry-type'), type.value);
+      body.append(inq.getAttribute('data-entry-message'), message);
+      var name = (fName.value || '').trim();
+      if (name) body.append(inq.getAttribute('data-entry-name'), name);
+      body.append(inq.getAttribute('data-entry-consent'), inq.getAttribute('data-consent-value'));
+
+      inqBusy = true;
+      if (inqBtn) inqBtn.disabled = true;
+      inqShow('접수 중…');
+      fetch(action, {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+        body: body.toString()
+      }).then(function () {
+        inq.hidden = true;
+        if (inqDone) { inqDone.hidden = false; try { inqDone.focus(); } catch (err) {} }
+      }).catch(function () {
+        inqShow('접수하지 못했습니다. 잠시 후 다시 시도하시거나 omstudio@tyanc.net으로 연락 주세요.', true);
+      }).then(function () {
+        inqBusy = false;
+        if (inqBtn) inqBtn.disabled = false;
+      });
+    });
   }
 })();
 </script>
