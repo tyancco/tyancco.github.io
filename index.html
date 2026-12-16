@@ -50,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@200;300;400&display=swap">
-<link rel="stylesheet" href="/assets/style.css?v=10">
+<link rel="stylesheet" href="/assets/style.css?v=11">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -481,6 +481,61 @@
       <p class="label">Contact</p>
       <p class="statement" style="margin-top:.6em">전시, 작가, 프로젝트 —<br>무엇이든 이야기해 주세요.</p>
       <p style="margin-top:clamp(26px,4vw,40px)"><a class="mail-link" href="mailto:official@tyanc.net">official@tyanc.net</a></p>
+      <div class="inq" id="inquiry">
+        <div class="inq-head">
+          <p class="inq-label">Quick Inquiry <span class="dot" aria-hidden="true">·</span> 간편 문의</p>
+          <p class="inq-lead">연락처와 문의 유형, 한 줄 내용만 적으면 접수됩니다. 확인 후 회신드리겠습니다.<span class="inq-en">Fill in contact, inquiry type, and a one-line message. We will review and get back to you.</span></p>
+        </div>
+        <form class="inq-form" id="inquiry-form" data-inquiry data-lang="bi" novalidate
+              data-form-action="https://docs.google.com/forms/d/e/1FAIpQLSfQ3B99ixMIRq85pkjAHBlosroVD3rIQMXbjRalYn0ChlVa7w/formResponse"
+              data-entry-contact="entry.1200412743"
+              data-entry-type="entry.373489305"
+              data-entry-message="entry.1434148203"
+              data-entry-name="entry.119517634"
+              data-entry-consent="entry.1701867693"
+              data-consent-value="위 개인정보 수집·이용 안내(회신 완료 후 1년 보관 및 Google Forms 위탁)에 동의합니다.">
+          <div class="inq-row">
+            <div class="inq-field">
+              <label for="inq-contact">연락처 <span class="en">Contact</span><span class="req" aria-hidden="true">*</span></label>
+              <input id="inq-contact" name="contact" type="text" required maxlength="200" placeholder="이메일 · 전화번호 · @인스타그램" autocomplete="email">
+            </div>
+            <div class="inq-field">
+              <label for="inq-name">성함/활동명 <span class="en">Name (Optional)</span></label>
+              <input id="inq-name" name="name" type="text" maxlength="100" placeholder="비워 두셔도 됩니다" autocomplete="name">
+            </div>
+          </div>
+          <fieldset class="inq-field inq-type">
+            <legend>문의 유형 <span class="en">Inquiry Type</span><span class="req" aria-hidden="true">*</span></legend>
+            <div class="inq-options">
+              <label><input type="radio" name="type" value="전시 홍보 웹페이지 (옴 스튜디오)" required><span>전시 홍보 웹페이지 (옴 스튜디오)<em>Exhibition Promo Page · OM Studio</em></span></label>
+              <label><input type="radio" name="type" value="작가 포트폴리오 제작 (옴 스튜디오)" required><span>작가 포트폴리오 제작 (옴 스튜디오)<em>Artist Portfolio · OM Studio</em></span></label>
+              <label><input type="radio" name="type" value="작품 소장·전시 문의 (갤러리 티와이)" required><span>작품 소장·전시 문의 (갤러리 티와이)<em>Artwork &amp; Exhibition Inquiry · Gallery TY</em></span></label>
+              <label><input type="radio" name="type" value="아티스트 매니지먼트·협업 (TY A&amp;C)" required><span>아티스트 매니지먼트·협업 (TY A&amp;C)<em>Artist Management &amp; Collaboration · TY A&amp;C</em></span></label>
+              <label><input type="radio" name="type" value="기타 문의" required><span>기타 문의<em>Other Inquiry</em></span></label>
+            </div>
+          </fieldset>
+          <div class="inq-sec">
+            <div class="inq-field">
+              <label for="inq-message">한 줄 문의 <span class="en">Message</span><span class="req" aria-hidden="true">*</span></label>
+              <textarea id="inq-message" name="message" rows="4" required maxlength="2000" placeholder="간단히 편하게 남겨 주세요. A short message is enough."></textarea>
+            </div>
+          </div>
+          <label class="inq-consent">
+            <input type="checkbox" name="consent" required>
+            <span>위 개인정보 수집·이용 안내(회신 완료 후 1년 보관 및 Google Forms 위탁)에 동의합니다.<em>I agree to the collection and use of my personal information above.</em> <a href="https://tyanc.net/privacy/">개인정보처리방침 Privacy Policy</a></span>
+          </label>
+          <p class="inq-msg" role="alert" aria-live="assertive"></p>
+          <div class="inq-actions">
+            <button class="inq-submit" type="submit">문의 접수하기 <span class="en">Send Inquiry</span> →</button>
+            <span class="inq-secure">Google Forms로 접수됩니다 · Processed via Google Forms</span>
+          </div>
+        </form>
+        <div class="inq-done" id="inquiry-done" role="status" tabindex="-1" hidden>
+          <p class="inq-done-label">접수 완료 · Received</p>
+          <p class="inq-done-title">확인 후 회신드리겠습니다.</p>
+          <p class="inq-done-text">We will review and get back to you. 남겨 주신 연락처로 순서대로 답변드립니다.</p>
+        </div>
+      </div>
       <p style="margin-top:clamp(22px,3vw,30px)"><a class="all-link" href="/contact/">연락처와 오시는 길 →</a></p>
     </div>
   </section>
@@ -525,6 +580,6 @@
   </div>
 </footer>
 
-<script src="/assets/main.js?v=6"></script>
+<script src="/assets/main.js?v=7"></script>
 </body>
 </html>

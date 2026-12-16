@@ -235,6 +235,15 @@ body.menu-open{overflow:hidden}
   border-left:1px solid var(--line);padding-left:clamp(14px,2vw,20px)
 }
 
+/* ── Package → sample link ─────────────────────────────────────── */
+.pkg-sample{
+  display:inline-block;margin-top:auto;padding-top:clamp(16px,2.2vw,22px);align-self:flex-start;
+  font-size:.84rem;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:3px;
+  transition:border-color .3s,color .3s
+}
+.pkg-sample:hover{border-color:var(--ink)}
+.pkg-sample span{display:inline-block;margin-left:.4em}
+
 /* ── Together: print & editorial ─────────────────────────────── */
 .more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
 .more li{
