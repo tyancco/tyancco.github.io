@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="606" height="727" viewBox="0 0 606 727" role="img" aria-labelledby="w1-title w1-desc">
+  <title id="w1-title">가상 작품 플레이스홀더: 새벽의 강</title>
+  <desc id="w1-desc">새벽빛과 수면을 추상적으로 표현한, 이미지 자리 표시용 도판입니다. 실제 작품 사진이 아닙니다.</desc>
+  <defs>
+    <linearGradient id="w1-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D5DFE3"/>
+      <stop offset="0.40" stop-color="#E6E2D9"/>
+      <stop offset="0.49" stop-color="#EFDCC5"/>
+      <stop offset="0.50" stop-color="#C7D2D6"/>
+      <stop offset="1" stop-color="#D9DDD6"/>
+    </linearGradient>
+    <radialGradient id="w1-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FBF0DC" stop-opacity="0.95"/>
+      <stop offset="0.55" stop-color="#F2DCBC" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F2DCBC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="w1-refl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8E9D0" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#F8E9D0" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="w1-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="w1-blur-s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="w1-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="606" height="727" fill="url(#w1-sky)"/>
+  <ellipse cx="398" cy="300" rx="170" ry="130" fill="url(#w1-sun)"/>
+  <circle cx="398" cy="296" r="34" fill="#FBF1DE" opacity="0.9"/>
+
+  <path d="M0 356 C110 344 198 350 300 345 C420 340 520 351 606 343 L606 372 L0 372 Z" fill="#93A3A9" opacity="0.4"/>
+  <rect y="360" width="606" height="367" fill="url(#w1-sky)" opacity="0.55"/>
+  <ellipse cx="398" cy="470" rx="58" ry="150" fill="url(#w1-refl)" filter="url(#w1-blur-s)"/>
+
+  <g stroke="#FCFCFA" stroke-width="1.4" opacity="0.42" stroke-linecap="round">
+    <line x1="70" y1="392" x2="250" y2="392"/>
+    <line x1="330" y1="404" x2="520" y2="404"/>
+    <line x1="120" y1="424" x2="300" y2="424"/>
+    <line x1="360" y1="438" x2="470" y2="438"/>
+    <line x1="40" y1="462" x2="210" y2="462"/>
+    <line x1="300" y1="480" x2="540" y2="480"/>
+    <line x1="110" y1="506" x2="270" y2="506"/>
+    <line x1="350" y1="524" x2="490" y2="524"/>
+    <line x1="60" y1="556" x2="250" y2="556"/>
+    <line x1="300" y1="578" x2="540" y2="578"/>
+    <line x1="150" y1="606" x2="320" y2="606"/>
+  </g>
+
+  <path d="M0 636 C120 618 210 648 318 658 C430 668 520 652 606 638 L606 727 L0 727 Z" fill="#55676F" opacity="0.28"/>
+
+  <rect width="606" height="727" filter="url(#w1-grain)" opacity="0.06"/>
+
+  <g>
+    <text x="28" y="40" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="11" letter-spacing="1.4" fill="#2B3438" opacity="0.72">가상 사례 · PLACEHOLDER</text>
+    <text x="578" y="46" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="19" letter-spacing="2" fill="#2B3438" opacity="0.72">01</text>
+  </g>
+
+  <rect x="0" y="643" width="606" height="84" fill="#FCFCFA" opacity="0.88"/>
+  <line x1="0" y1="643" x2="606" y2="643" stroke="#E5E3DD" stroke-width="1"/>
+  <text x="28" y="676" font-family="'Noto Serif CJK KR','Noto Serif KR','Nanum Myeongjo',serif" font-size="17" letter-spacing="0.5" fill="#1A1A1A">새벽의 강</text>
+  <text x="28" y="700" font-family="Georgia,'Times New Roman',serif" font-size="12" letter-spacing="1.2" fill="#5E5B55">River at Dawn · 2025</text>
+  <text x="578" y="700" text-anchor="end" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="11" letter-spacing="0.5" fill="#5E5B55">72.7 × 60.6 cm</text>
+</svg>

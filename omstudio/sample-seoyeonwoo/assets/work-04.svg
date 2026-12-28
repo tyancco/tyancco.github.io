@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="380" viewBox="0 0 280 380" role="img" aria-labelledby="w4-title w4-desc">
+  <title id="w4-title">가상 작품 플레이스홀더: 강변의 아침</title>
+  <desc id="w4-desc">강변의 아침빛과 수채 물감의 번짐을 추상적으로 표현한, 이미지 자리 표시용 도판입니다. 실제 작품 사진이 아닙니다.</desc>
+  <defs>
+    <filter id="w4-wash" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <filter id="w4-wash-s" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="w4-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="280" height="380" fill="#F2EDE1"/>
+  <g filter="url(#w4-wash)">
+    <ellipse cx="86" cy="96" rx="82" ry="52" fill="#D9B98C" opacity="0.62"/>
+    <ellipse cx="198" cy="104" rx="64" ry="44" fill="#B6C1A4" opacity="0.55"/>
+    <ellipse cx="150" cy="164" rx="118" ry="38" fill="#B4C7CB" opacity="0.62"/>
+    <ellipse cx="60" cy="210" rx="66" ry="46" fill="#D2BC9C" opacity="0.5"/>
+    <ellipse cx="212" cy="214" rx="70" ry="40" fill="#A9BBAE" opacity="0.48"/>
+  </g>
+  <g filter="url(#w4-wash-s)">
+    <path d="M0 262 C70 244 130 272 190 260 C232 252 260 262 280 254 L280 302 L0 302 Z" fill="#98B4BA" opacity="0.55"/>
+    <ellipse cx="150" cy="282" rx="88" ry="12" fill="#EADFC7" opacity="0.55"/>
+    <ellipse cx="88" cy="300" rx="58" ry="18" fill="#C8B08F" opacity="0.42"/>
+  </g>
+
+  <g stroke="#7C8D8D" stroke-width="0.9" opacity="0.35" fill="none">
+    <path d="M22 300 C80 290 140 300 258 290"/>
+    <path d="M40 318 C100 312 170 320 240 312"/>
+  </g>
+
+  <rect width="280" height="380" filter="url(#w4-grain)" opacity="0.07"/>
+
+  <g fill="#333C3A" opacity="0.72">
+    <text x="16" y="24" font-family="'Noto Sans CJK KR','Noto Sans KR','Malgun Gothic',sans-serif" font-size="7" letter-spacing="0.9">가상 사례 · PLACEHOLDER</text>
+    <text x="264" y="27" text-anchor="end" font-family="Georgia,'Times New Roman',serif" font-size="12" letter-spacing="1.4">04</text>
+  </g>
+
+  <rect x="0" y="300" width="280" height="80" fill="#FCFCFA" opacity="0.9"/>
+  <line x1="0" y1="300" x2="280" y2="300" stroke="#E5E3DD" stroke-width="1"/>
+  <text x="16" y="330" font-family="'Noto Serif CJK KR','Noto Serif KR','Nanum Myeongjo',serif" font-size="13" letter-spacing="0.4" fill="#1A1A1A">강변의 아침</text>
+  <text x="16" y="349" font-family="Georgia,'Times New Roman',serif" font-size="9.5" letter-spacing="1" fill="#5E5B55">Morning by the River · 2024</text>
+  <text x="264" y="349" text-anchor="end" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="8.5" letter-spacing="0.3" fill="#5E5B55">38.0 × 28.0 cm</text>
+</svg>
