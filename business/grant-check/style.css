@@ -113,19 +113,6 @@
 .gc-bar{display:none}
 
 /* ── Free diagnosis ───────────────────────────────────────────── */
-.gc-dodont{
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.8vw,40px);
-  border-top:1px solid var(--line);padding-top:clamp(22px,3vw,34px);
-}
-.gc-dodont h3{
-  display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em .6em;
-  font-family:var(--sans);font-weight:500;font-size:1rem;line-height:1.6;color:var(--ink);margin-bottom:.7em;
-}
-.gc-dodont h3 span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:400}
-.gc-dodont ul li{position:relative;padding-left:1.05em;padding-top:.55em;font-size:.92rem;line-height:1.75;color:var(--ink-soft)}
-.gc-dodont ul li::before{content:"";position:absolute;left:0;top:1.28em;width:5px;height:1px;background:var(--muted)}
-.gc-dodont ul li .gc-en{font-size:.82em;margin-top:.1em}
-
 .gc-cta{
   display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px clamp(20px,3vw,40px);align-items:center;
   margin-top:clamp(32px,4.4vw,52px);padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--line);
@@ -165,7 +152,6 @@
   .gc-facts>div:nth-child(even){padding-left:0}
   .gc-facts>div:nth-last-child(-n+2){border-bottom:1px solid var(--line-soft)}
   .gc-facts>div:last-child{border-bottom:0}
-  .gc-dodont{grid-template-columns:1fr;gap:20px}
   .gc-cta{grid-template-columns:1fr}
   .gc-panel-top{grid-template-columns:minmax(0,1fr) auto;gap:14px 12px}
   .gc-score{grid-column:1;grid-row:1}
