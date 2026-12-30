@@ -35,7 +35,7 @@
 - [디자인 · 브랜딩 (Design & Branding)](https://tyanc.net/business/#design-branding): 전시 도록·리플렛·포스터 기획과 인쇄, 작가·브랜드 BI/CI 디자인.
 - [예술 교육 (Art Education)](https://tyanc.net/business/#art-education): 청소년·성인 문화예술 체험 프로그램, 지자체·기관·학교 대상 맞춤 강연과 워크숍.
 - [아트상품 개발 · 유통 (Art Merchandise & Distribution)](https://tyanc.net/business/#art-merchandise): 원작 기반 한정판 에디션·판화·아트 굿즈 기획·제작과 국내외 온·오프라인 유통.
-- [2027 경남문화예술진흥원 공모 자가 체크리스트 (15문항)](https://tyanc.net/business/grant-check/): 2027 지역문화예술육성지원사업(경남문화예술진흥원 공고 제2026-324호, 신청기간 2026-12-21~2027-01-15 17:00, NCAS 온라인 접수) 신청 전 15문항 예/아니오 자가 체크와 무료 15분 진단 안내. 문의: https://tyanc.net/contact/
+- [지역 문화예술 보조금 지원 사업 자가 체크 (15문항)](https://tyanc.net/business/grant-check/): 2027 지역문화예술육성지원사업(경남문화예술진흥원 공고 제2026-324호, 신청기간 2026-12-21~2027-01-15 17:00, NCAS 온라인 접수) 신청 전 15문항 예/아니오 자가 체크와 전문가 무료 상담 안내. 문의: https://tyanc.net/contact/
 
 ## 주요 프로젝트
 
@@ -63,7 +63,7 @@
 - [홈](https://tyanc.net/): 회사·갤러리 소개, 주요 프로젝트와 사업 영역 요약
 - [About](https://tyanc.net/about/): 연혁(2014 통영 → 2020 마산), 비전, 미션, 핵심 가치
 - [Business](https://tyanc.net/business/): 여덟 가지 사업 영역 상세
-- [진흥원 공모 자가 체크 (Grant Check)](https://tyanc.net/business/grant-check/): 2027 경남문화예술진흥원 공모 신청 전 15문항 자가 체크리스트와 무료 15분 진단 안내
+- [지역 문화예술 보조금 지원 사업 자가 체크 (Grant Check)](https://tyanc.net/business/grant-check/): 지역 문화예술 보조금 지원 사업 신청 전 15문항 자가 체크와 전문가 무료 상담 안내 (2027 경남문화예술진흥원 지역문화예술육성지원사업 공고 기준)
 - [Projects](https://tyanc.net/projects/): 프로젝트 아카이브 6건
 - [Art Exhibition](https://tyanc.net/exhibition/): 전시 아카이브 안내 — 전시 기록 69건을 galleryty.com 에서 공개
 - [Contact](https://tyanc.net/contact/): 주소, 전화, 이메일, 관람 시간
