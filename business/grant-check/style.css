@@ -114,7 +114,7 @@
 
 /* ── Free diagnosis ───────────────────────────────────────────── */
 .gc-dodont{
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.8vw,40px);
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.8vw,40px);
   border-top:1px solid var(--line);padding-top:clamp(22px,3vw,34px);
 }
 .gc-dodont h3{
