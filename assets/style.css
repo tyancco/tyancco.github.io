@@ -524,3 +524,14 @@ fieldset.inq-type>legend{padding:0}
   .inq-options{grid-template-columns:1fr}
   .inq-submit{width:100%;text-align:center}
 }
+
+/* ── Link to the grant self-check (business · contact) ────────── */
+.gc-link{margin-top:1.15em}
+.gc-link a{
+  display:inline-block;font-size:.88rem;line-height:1.7;color:var(--ink);
+  border-bottom:1px solid var(--line);padding-bottom:4px;
+  transition:border-color .35s var(--ease);
+}
+.gc-link a:hover{border-color:var(--ink)}
+.gc-link a span{display:block;font-size:.8em;color:var(--muted);letter-spacing:.01em}
+.gc-contact-link{margin-top:clamp(30px,4.2vw,46px);max-width:780px}
