@@ -96,6 +96,9 @@ body.menu-open{overflow:hidden}
 
 /* ── Hero ─────────────────────────────────────────────────────── */
 .hero{padding-top:clamp(112px,15vh,160px);padding-bottom:clamp(44px,6vw,80px)}
+/* Checklist lead block placed above the hero */
+.sec-lead{padding-top:clamp(100px,13vh,128px);padding-bottom:clamp(44px,5.6vw,72px);border-top:0}
+.sec-lead + .hero{padding-top:clamp(40px,5vw,64px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero-kicker{
   display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;
@@ -403,6 +406,8 @@ body.menu-open{overflow:hidden}
 @media (max-width:640px){
   body{font-size:16px;line-height:1.85}
   .hero{padding-top:96px}
+  .sec-lead{padding-top:96px;padding-bottom:40px}
+  .sec-lead + .hero{padding-top:36px}
   .hero h1{font-size:clamp(1.72rem,7.4vw,2.2rem);line-height:1.36}
   .hero h1 em{white-space:normal}
   .hero-visual{max-width:200px}
